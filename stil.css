@@ -70,11 +70,15 @@ figure img { width: 100%; border-radius: var(--rund); cursor: zoom-in; backgroun
 figcaption { margin-top: 8px; color: var(--leise); font-size: 14px; }
 .zwei { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin: 8px 0 24px; align-items: start; }
 .zwei figure, .wagen figure, .handys figure { max-width: none; }
+.paar { grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); }
 .zwei figure { margin: 0; }
+.zwei figcaption b { color: var(--text); font-weight: 600; }
 .zwei img { aspect-ratio: 16 / 9; object-fit: cover; }
 .handys { display: flex; flex-wrap: wrap; gap: 22px; margin: 8px 0 24px; }
 .handys figure { width: 228px; margin: 0; }
 .handys img { border-radius: 26px; }
+.quer { max-width: 600px; }
+.quer img { border-radius: 34px; }
 
 /* Steckbrief */
 .brief { float: right; width: 310px; margin: 4px 0 24px 32px; background: var(--flaeche); border-radius: var(--rund); overflow: hidden; }
