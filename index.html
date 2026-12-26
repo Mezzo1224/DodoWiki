@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dodo Roleplay Wiki</title>
+<meta name="description" content="Das Wiki zu Dodo Roleplay: Jobs, Fahrzeuge, Bank, Handy, Gangs und alle Orte in Dodo City.">
+<link rel="icon" href="bilder/logo.png">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header id="leiste">
+	<a class="marke" href="#"><img src="bilder/logo.png" alt=""><div><b>Dodo</b><span>WIKI</span></div></a>
+	<button id="auf" type="button" aria-expanded="false" aria-controls="menue">Menü</button>
+	<form id="suche" role="search"><input type="search" placeholder="Suchen" aria-label="Wiki durchsuchen" autocomplete="off"></form>
+	<nav id="menue" aria-label="Kategorien"></nav>
+</header>
+<main>
+
+<div id="start">
+	<div class="kopf">
+		<img src="bilder/stadt_nacht.jpg" alt="Dodo City bei Nacht">
+		<div>
+			<h1>Dodo Roleplay Wiki</h1>
+			<p>Jobs, Autos, Wohnungen, Gangs: So funktioniert das Leben in Dodo City.</p>
+			<a class="knopf gold" href="#einstieg">Neu in der Stadt</a><a class="knopf" href="#steuerung">Steuerung</a>
+		</div>
+	</div>
+	<div id="kategorien"></div>
+</div>
+<div id="treffer" aria-live="polite"></div>
+
+<!-- ==================== Erste Schritte ==================== -->
+<section class="kat" id="k-start" data-titel="Erste Schritte" data-bild="strasse_tag">
+
+<article id="einstieg">
+	<h1>Neu in der Stadt</h1>
+	<p class="lead">Du startest mit 35.000 $ Bargeld, einem Handy und einem Tutorial, das dir die Stadt zeigt.</p>
+	<figure><img src="bilder/startbild.jpg" alt="Startbildschirm Willkommen bei Dodo Roleplay"><figcaption>Der Startbildschirm nach der Charakter-Erstellung</figcaption></figure>
+	<h2>Charakter erstellen</h2>
+	<p>Im Raum für Fahndungsfotos legst du Namen, Geburtsdatum und Aussehen fest. Danach geht es an den Startplatz vor dem Rathaus.</p>
+	<h2>Das Tutorial</h2>
+	<p>Oben links steht immer die nächste Aufgabe. Alle Aufgaben findest du unter <kbd>Esc</kbd> → Tutorial, dort lässt es sich auch überspringen. Die Belohnung bekommst du einmal pro Charakter.</p>
+	<figure><img src="bilder/tutorial.jpg" alt="Alle Tutorial-Aufgaben im Menü" loading="lazy"></figure>
+	<div class="tab"><table>
+		<tr><th>Aufgabe</th><th>So geht es</th><th class="zahl">Belohnung</th></tr>
+		<tr><td>Handy öffnen</td><td><kbd>P</kbd> drücken</td><td class="zahl">2.500 $</td></tr>
+		<tr><td>Bankkonto eröffnen</td><td><kbd>E</kbd> am Bankschalter</td><td class="zahl">25.000 $</td></tr>
+		<tr><td>Job annehmen</td><td><kbd>Esc</kbd> → Berufe</td><td class="zahl">2.500 $</td></tr>
+		<tr><td>Erstes Geld verdienen</td><td>In deinem Job arbeiten</td><td class="zahl">2.500 $</td></tr>
+		<tr><td>Geldautomat benutzen</td><td>Geld einzahlen oder abheben</td><td class="zahl">2.500 $</td></tr>
+		<tr><td>Etwas essen</td><td>In die Hand nehmen, Linksklick halten</td><td class="zahl">2.500 $</td></tr>
+		<tr><td>Tagesbonus abholen</td><td><kbd>Esc</kbd> → Belohnungen</td><td class="zahl">2.500 $</td></tr>
+		<tr><td>Führerschein machen</td><td>Prüfung in der Fahrschule am Rathaus</td><td class="zahl">2.500 $</td></tr>
+		<tr><td>Auto kaufen</td><td>Im Autohaus</td><td class="zahl">2.500 $</td></tr>
+		<tr><td>Auto tanken</td><td>Motor aus, <kbd>E</kbd> an der Zapfsäule</td><td class="zahl">2.500 $</td></tr>
+		<tr><td>In einer Garage parken</td><td>Aussteigen, <kbd>E</kbd> am Ring</td><td class="zahl">2.500 $</td></tr>
+		<tr><td>Tür kaufen</td><td>Tür ansehen, <kbd>X</kbd> drücken</td><td class="zahl">2.500 $</td></tr>
+	</table></div>
+	<p>Vier Aufgaben sind freiwillig und bringen ebenfalls je 2.500 $: Kleidung kaufen, zum Friseur gehen, den Ausweis zeigen und den eigenen Kontakt teilen.</p>
+	<h2>Gut zu wissen</h2>
+	<ul>
+		<li>Wer 15 Minuten nichts drückt, wird vom Server getrennt. Eine Minute vorher erscheint ein Countdown.</li>
+		<li>Bargeld trägst du bei dir und kannst es verlieren. Auf dem Konto ist es sicher.</li>
+		<li>Orte findest du über die <a href="#gps">GPS-App</a>, sie zeichnet dir die Route auf die Straße.</li>
+	</ul>
+</article>
+
+<article id="steuerung">
+	<h1>Steuerung</h1>
+	<p class="lead">Die Tasten in der Grundeinstellung. Ändern kannst du sie unter <kbd>Esc</kbd> → Spielmenü.</p>
+	<h2>Zu Fuß</h2>
+	<div class="tab"><table class="tasten">
+		<tr><td><kbd>E</kbd></td><td>Benutzen: Türen, Ringe am Boden, Personen hinter der Theke</td></tr>
+		<tr><td><kbd>X</kbd></td><td><a href="#interaktionsrad">Interaktionsrad</a></td></tr>
+		<tr><td><kbd>I</kbd></td><td>Inventar</td></tr>
+		<tr><td><kbd>1</kbd> bis <kbd>5</kbd></td><td>Schnellplatz in die Hand nehmen</td></tr>
+		<tr><td>Linksklick</td><td>Item in der Hand benutzen</td></tr>
+		<tr><td><kbd>G</kbd></td><td>Item ablegen</td></tr>
+		<tr><td><kbd>P</kbd></td><td>Handy</td></tr>
+		<tr><td><kbd>K</kbd></td><td>Diensttablet (Staatsjobs)</td></tr>
+		<tr><td><kbd>F</kbd></td><td>Taschenlampe</td></tr>
+		<tr><td><kbd>C</kbd></td><td>Ansicht wechseln</td></tr>
+		<tr><td><kbd>Q</kbd></td><td>Props</td></tr>
+		<tr><td><kbd>T</kbd></td><td>Physgun</td></tr>
+		<tr><td><kbd>Shift</kbd></td><td>Rennen</td></tr>
+		<tr><td><kbd>Tab</kbd></td><td>Spielerliste (halten)</td></tr>
+		<tr><td><kbd>Esc</kbd></td><td>Menü</td></tr>
+	</table></div>
+	<h2>Sprechen und Antworten</h2>
+	<div class="tab"><table class="tasten">
+		<tr><td><kbd>V</kbd></td><td>Sprechen</td></tr>
+		<tr><td><kbd>Z</kbd></td><td>Sprechweite: Flüstern, Normal, Rufen</td></tr>
+		<tr><td><kbd>B</kbd></td><td>Funk (halten)</td></tr>
+		<tr><td><kbd>Enter</kbd></td><td>Chat</td></tr>
+		<tr><td><kbd>Y</kbd> / <kbd>N</kbd></td><td>Anfrage annehmen oder ablehnen</td></tr>
+	</table></div>
+	<p>Die Angaben für Z und Y gelten für eine deutsche Tastatur.</p>
+	<h2>Im Auto</h2>
+	<div class="tab"><table class="tasten">
+		<tr><td><kbd>E</kbd></td><td>Aussteigen</td></tr>
+		<tr><td><kbd>R</kbd></td><td>Motor an und aus</td></tr>
+		<tr><td><kbd>F</kbd></td><td>Licht</td></tr>
+		<tr><td>Leertaste</td><td>Handbremse</td></tr>
+		<tr><td>Linksklick</td><td>Hupe</td></tr>
+		<tr><td><kbd>C</kbd></td><td>Gurt</td></tr>
+		<tr><td><kbd>Shift</kbd></td><td>Tempomat</td></tr>
+		<tr><td>Maustaste 4 / 5</td><td>Blinker links und rechts</td></tr>
+		<tr><td><kbd>J</kbd></td><td>Kamera wechseln</td></tr>
+		<tr><td>Rechtsklick</td><td>Blick nach hinten (halten)</td></tr>
+		<tr><td><kbd>G</kbd></td><td>Einsatzfahrzeug: Blaulicht, Sirene, aus</td></tr>
+	</table></div>
+	<h2>Im Hubschrauber</h2>
+	<div class="tab"><table class="tasten">
+		<tr><td>Leertaste / <kbd>Strg</kbd></td><td>Steigen und sinken</td></tr>
+		<tr><td><kbd>W</kbd> <kbd>S</kbd></td><td>Vor und zurück</td></tr>
+		<tr><td><kbd>A</kbd> <kbd>D</kbd></td><td>Drehen, mit gehaltener <kbd>Alt</kbd> seitlich fliegen</td></tr>
+	</table></div>
+</article>
+
+<article id="interaktionsrad">
+	<h1>Interaktionsrad</h1>
+	<p class="lead">Mit <kbd>X</kbd> öffnest du alles, was gerade möglich ist. Was im Rad steht, hängt davon ab, wen oder was du ansiehst.</p>
+	<div class="tab"><table>
+		<tr><th>Bereich</th><th>Inhalt</th></tr>
+		<tr><td>Person</td><td>Ausweis, Führerschein oder Waffenschein zeigen, in die Gang einladen</td></tr>
+		<tr><td>Kleidung</td><td>Einzelne Teile aus- und anziehen</td></tr>
+		<tr><td>Emotes</td><td>Winken, Hinsetzen, Tanzen und mehr</td></tr>
+		<tr><td>Tür</td><td>Kaufen, anklopfen, auf- und abschließen</td></tr>
+		<tr><td>Fahrzeug</td><td>Einsteigen, Kofferraum, tanken, Licht und Signale, umgekipptes Auto aufrichten</td></tr>
+		<tr><td>Job</td><td>Aktionen deines Berufs, zum Beispiel Taxameter, Rechnung, Handschellen oder Wiederbeleben</td></tr>
+	</table></div>
+</article>
+
+<article id="chat">
+	<h1>Chat, Sprache und Funk</h1>
+	<p class="lead">Wer dich hört, entscheidet die Entfernung. Mit <kbd>Z</kbd> wechselst du die Sprechweite.</p>
+	<div class="tab"><table>
+		<tr><th>Sprechweite</th><th>Reichweite</th></tr>
+		<tr><td>Flüstern</td><td>etwa 5 Meter</td></tr>
+		<tr><td>Normal</td><td>etwa 20 Meter</td></tr>
+		<tr><td>Rufen</td><td>etwa 50 Meter</td></tr>
+	</table></div>
+	<p>Über Funk (<kbd>B</kbd> halten) erreichst du alle Kollegen im Dienst, egal wo sie sind. Ferngespräche führst du mit dem <a href="#handy">Handy</a>.</p>
+	<h2>Befehle</h2>
+	<div class="tab"><table class="tasten">
+		<tr><td><kbd>/hilfe</kbd></td><td>Alle Befehle anzeigen</td></tr>
+		<tr><td><kbd>/me</kbd></td><td>Eine Handlung beschreiben</td></tr>
+		<tr><td><kbd>/y</kbd></td><td>Rufen, weiter zu lesen als normaler Text</td></tr>
+		<tr><td><kbd>/e</kbd></td><td>Emote abspielen</td></tr>
+		<tr><td><kbd>/jobs</kbd>, <kbd>/job</kbd></td><td>Jobs anzeigen und wechseln</td></tr>
+		<tr><td><kbd>/geld</kbd>, <kbd>/bank</kbd></td><td>Bargeld und Kontostand</td></tr>
+		<tr><td><kbd>/geben</kbd></td><td>Bargeld an die Person vor dir geben</td></tr>
+		<tr><td><kbd>/funk</kbd></td><td>Text in den Funk deines Jobs</td></tr>
+		<tr><td><kbd>/g</kbd></td><td>Text an deine Gang</td></tr>
+	</table></div>
+</article>
+
+<article id="menue-esc">
+	<h1>Das Menü (Esc)</h1>
+	<p class="lead">Vieles erledigst du direkt im Menü, ohne durch die Stadt zu laufen.</p>
+	<div class="tab"><table>
+		<tr><td>Tutorial</td><td>Alle Aufgaben und ihr Stand</td></tr>
+		<tr><td>Berufe</td><td>Jobs annehmen und kündigen, Staatsjobs mit ihrer Leitung</td></tr>
+		<tr><td>Stadt</td><td>Geltende Gesetze und die Wahl zum Bürgermeister</td></tr>
+		<tr><td>Shop</td><td><a href="#esc-shop">Geräte und Werkzeug</a> für Mine, Anbau und Zuhause</td></tr>
+		<tr><td>Belohnungen</td><td><a href="#battle-pass">Battle Pass</a>, <a href="#tagesbonus">Tagesbonus</a> und <a href="#kisten">Kisten</a></td></tr>
+		<tr><td>Premium</td><td>Vorteile und Restlaufzeit</td></tr>
+		<tr><td>Einstellungen</td><td>Grafik, Lautstärken und Anzeige</td></tr>
+	</table></div>
+	<h2>Wenn das Spiel ruckelt</h2>
+	<p>Unter Einstellungen gibt es drei Voreinstellungen: Schnell, Ausgewogen und Schön. Am meisten bringen danach weniger Details in der Ferne, die Spiegelung im Wasser und die Schatten.</p>
+</article>
+</section>
+
+<!-- ==================== Dein Charakter ==================== -->
+<section class="kat" id="k-charakter" data-titel="Dein Charakter" data-bild="metropolis">
+
+<article id="gesundheit">
+	<h1>Leben, Hunger und Ausdauer</h1>
+	<p class="lead">Drei Balken über den Schnellplätzen zeigen, wie es dir geht.</p>
+	<ul>
+		<li><b>Leben:</b> Verband, Schmerztabletten und Erste-Hilfe-Set heilen dich, ebenso ein Sanitäter.</li>
+		<li><b>Hunger:</b> Von satt bis leer dauert es gut zwei Stunden. Mit leerem Magen erholt sich deine Ausdauer viel langsamer.</li>
+		<li><b>Ausdauer:</b> Rennen und Springen kosten Ausdauer. Ist sie aufgebraucht, kannst du erst wieder rennen, wenn sie sich etwas erholt hat.</li>
+	</ul>
+	<h2>Bewusstlos</h2>
+	<figure><img src="bilder/bewusstlos.jpg" alt="Anzeige Bewusstlos mit Countdown und Notruf-Knopf" loading="lazy"></figure>
+	<p>Sterben gibt es nicht. Ohne Leben fällst du bewusstlos um und kannst einen Notruf absetzen. Ein Sanitäter hat fünf Minuten Zeit, dich wiederzubeleben.</p>
+	<p>Kommt niemand, wachst du an einem Startplatz wieder auf. Dein Inventar bleibt fünf Minuten lang als Rucksack am Unfallort liegen, und jeder kann ihn öffnen.</p>
+	<h2>Alkohol und Joints</h2>
+	<p>Wer trinkt, sieht verschwommen und läuft Schlangenlinien. Joints verändern die Farben. Beides lässt von selbst nach.</p>
+</article>
+
+<article id="inventar">
+	<h1>Inventar und Taschen</h1>
+	<p class="lead">Du trägst bis zu 30 kg. Mit einer Tasche passt mehr hinein.</p>
+	<figure><img src="bilder/inventar.jpg" alt="Inventar links, Boden rechts" loading="lazy"><figcaption>Links dein Inventar, rechts was am Boden oder in einer Kiste liegt</figcaption></figure>
+	<ul>
+		<li>Die ersten fünf Plätze sind die Schnellplätze für die Tasten <kbd>1</kbd> bis <kbd>5</kbd>.</li>
+		<li>Rechtsklick auf ein Item zeigt, was damit möglich ist.</li>
+		<li>Handy, Schlüssel und Physgun gehören fest zu dir.</li>
+	</ul>
+	<h2>Taschen</h2>
+	<div class="tab"><table>
+		<tr><th>Tasche</th><th class="zahl">Mehr Plätze</th><th class="zahl">Mehr Gewicht</th></tr>
+		<tr><td>Umhängetasche</td><td class="zahl">2</td><td class="zahl">10 kg</td></tr>
+		<tr><td>Rucksack</td><td class="zahl">5</td><td class="zahl">20 kg</td></tr>
+	</table></div>
+	<p>Ziehst du die Tasche aus, bleibt ihr Inhalt darin. So kannst du sie ablegen oder jemandem geben.</p>
+	<h2>Lagern</h2>
+	<p>Mehr Platz bieten der Kofferraum deines Autos und eine Lagerkiste aus dem <a href="#esc-shop">Shop</a>. Beides lässt sich abschließen.</p>
+</article>
+
+<article id="ausweis">
+	<h1>Ausweis und Bekanntschaften</h1>
+	<p class="lead">Fremde heißen „Unbekannt“, bis sie sich ausweisen.</p>
+	<p>Sieh die Person an, drücke <kbd>X</kbd> und zeig deinen Ausweis. Danach kennt sie deinen Namen. Umgekehrt gilt dasselbe, also frag ruhig nach.</p>
+	<div class="tab"><table>
+		<tr><th>Dokument</th><th>Woher</th><th>Wofür</th></tr>
+		<tr><td>Ausweis</td><td>Hast du von Anfang an</td><td>Name und Geburtsdatum nachweisen</td></tr>
+		<tr><td>Führerschein</td><td><a href="#fuehrerschein">Fahrschule am Rathaus</a></td><td>Autos kaufen</td></tr>
+		<tr><td>Waffenschein</td><td>Polizei</td><td>Einkaufen im Waffenladen</td></tr>
+		<tr><td>Dienstmarke</td><td>Waffenkammer der Polizei</td><td>Sich als Polizist ausweisen</td></tr>
+	</table></div>
+	<p>Die Polizei kann Führerschein und Waffenschein wieder entziehen.</p>
+</article>
+
+<article id="kleidung">
+	<h1>Kleidung und Friseur</h1>
+	<p class="lead">Zwei Modegeschäfte und ein Friseur kümmern sich um dein Aussehen.</p>
+	<figure><img src="bilder/kleidung.jpg" alt="Kleidungsgeschäft mit Auswahl und Vorschau" loading="lazy"><figcaption>Auswahl links, Vorschau rechts: Ziehen dreht die Figur</figcaption></figure>
+	<div class="tab"><table>
+		<tr><td>Metropolis</td><td>Kleidung</td></tr>
+		<tr><td>Urban Outfits</td><td>Kleidung</td></tr>
+		<tr><td>Kamm und Klinge</td><td>Frisuren und Bärte</td></tr>
+	</table></div>
+	<ul>
+		<li>Gekaufte Kleidung ist ein Item: Du kannst sie ablegen, einlagern oder verschenken.</li>
+		<li>Kleidung aus Kisten und Battle Pass ist dauerhaft freigeschaltet. Du ziehst sie in jedem Kleidungsgeschäft kostenlos an, im Bereich Freigeschaltet.</li>
+		<li>Ausziehen geht überall über <kbd>X</kbd> → Kleidung.</li>
+	</ul>
+	<figure><img src="bilder/friseur.jpg" alt="Auswahl der Frisuren beim Friseur" loading="lazy"></figure>
+</article>
+
+<article id="emotes">
+	<h1>Emotes</h1>
+	<p class="lead">Gesten und Tänze startest du über <kbd>X</kbd> → Emotes oder mit <kbd>/e</kbd> im Chat.</p>
+	<div class="tab"><table>
+		<tr><td>Haltung</td><td>Hände hoch, Hinsetzen, Auf den Boden, Hocken, Knien, Arme verschränken, Anlehnen</td></tr>
+		<tr><td>Gesten</td><td>Winken, Zeigen, Muskeln, Dab</td></tr>
+		<tr><td>Tänze</td><td>Tanzen, Disco</td></tr>
+		<tr><td>Aus dem Battle Pass</td><td>Salutieren, Schattenboxen, Herzgruß</td></tr>
+	</table></div>
+</article>
+</section>
+
+<!-- ==================== Jobs ==================== -->
+<section class="kat" id="k-jobs" data-titel="Jobs" data-bild="paketdepot">
+
+<article id="jobs">
+	<h1>Alle Jobs im Überblick</h1>
+	<p class="lead">Freie Jobs nimmst du unter <kbd>Esc</kbd> → Berufe an und legst sie dort auch wieder ab. Zwischen zwei Wechseln liegt eine kurze Wartezeit.</p>
+	<div class="tab"><table>
+		<tr><th>Job</th><th>Aufgabe</th><th>Zugang</th><th class="zahl">Plätze</th></tr>
+		<tr><td><a href="#koch">Koch</a></td><td>Gerichte kochen und verkaufen</td><td>Frei</td><td class="zahl">6</td></tr>
+		<tr><td><a href="#taxifahrer">Taxifahrer</a></td><td>Fahrgäste ans Ziel bringen</td><td>Frei</td><td class="zahl">6</td></tr>
+		<tr><td><a href="#mechaniker">Mechaniker</a></td><td>Autos und Anlagen reparieren</td><td>Frei</td><td class="zahl">6</td></tr>
+		<tr><td><a href="#lieferant">Lieferant</a></td><td>Pakete ausfahren</td><td>Frei</td><td class="zahl">8</td></tr>
+		<tr><td><a href="#muellabfuhr">Müllabfuhr</a></td><td>Tonnen leeren</td><td>Frei</td><td class="zahl">8</td></tr>
+		<tr><td><a href="#bergarbeiter">Bergarbeiter</a></td><td>Erz abbauen und verarbeiten</td><td>Frei</td><td class="zahl">6</td></tr>
+		<tr><td><a href="#obdachloser">Obdachloser</a></td><td>Um Spenden bitten</td><td>Frei</td><td class="zahl">6</td></tr>
+		<tr><td><a href="#feuerwehr">Feuerwehr</a></td><td>Brände löschen</td><td>Frei</td><td class="zahl">8</td></tr>
+		<tr><td><a href="#anwalt">Anwalt</a></td><td>Inhaftierte auf Kaution freiholen</td><td>Frei</td><td class="zahl">4</td></tr>
+		<tr><td><a href="#polizei">Polizei</a></td><td>Streife, Festnahmen, Ermittlungen</td><td>Bewerbung</td><td class="zahl">6</td></tr>
+		<tr><td><a href="#rettungsdienst">Rettungsdienst</a></td><td>Bewusstlose retten, Verletzte behandeln</td><td>Bewerbung</td><td class="zahl">6</td></tr>
+		<tr><td><a href="#buergermeister">Bürgermeister</a></td><td>Gesetze und Ausgangssperren</td><td>Wahl</td><td class="zahl">1</td></tr>
+		<tr><td><a href="#dealer">Dealer</a></td><td>Gras anbauen und verkaufen</td><td>Frei</td><td class="zahl">4</td></tr>
+		<tr><td><a href="#dieb">Dieb</a></td><td>Taschen leeren, Schlösser knacken</td><td>Frei</td><td class="zahl">4</td></tr>
+		<tr><td><a href="#raeuber">Räuber</a></td><td>Läden überfallen</td><td>Frei</td><td class="zahl">3</td></tr>
+	</table></div>
+	<h2>Dienst und Ränge</h2>
+	<p>Viele Jobs haben Ränge. Höhere Ränge dürfen mehr, etwa Rechnungen schreiben oder Personal verwalten. Befördert wirst du von der Leitung deines Jobs.</p>
+	<p>Bei Jobs mit Dienststelle beginnst du den Dienst im Ring vor Ort mit <kbd>E</kbd>. Erst dann bekommst du Ausrüstung, Dienstwagen und Funk. Am Dienstende gibst du alles zurück.</p>
+	<p>Verlässt du den Server, bist du danach wieder Bürger. Polizei, Rettungsdienst und der gewählte Bürgermeister behalten ihren Job.</p>
+</article>
+
+<article id="koch">
+	<h1>Koch</h1>
+	<aside class="brief"><img src="bilder/kueche.jpg" alt="Rezepte an der Küche von King Fries"><dl>
+		<dt>Zugang</dt><dd>Frei</dd><dt>Küchen</dt><dd>King Fries, Golden Dragon, Ristorante</dd><dt>Ränge</dt><dd>Küchenhilfe, Koch, Chefkoch, Küchenchef, Restaurantleiter</dd></dl></aside>
+	<p class="lead">Du kaufst Zutaten ein, kochst am Herd und verkaufst die Gerichte an andere Spieler.</p>
+	<ol>
+		<li>Zutaten im Großhandel kaufen. Die GPS-App führt dich hin.</li>
+		<li>In einer Küche <kbd>E</kbd> drücken und ein Rezept wählen.</li>
+		<li>Stehen bleiben, bis das Gericht fertig ist.</li>
+		<li>Kunden ansehen und über <kbd>X</kbd> → Restaurant das Gericht zum eigenen Preis anbieten.</li>
+	</ol>
+	<h2>Rezepte</h2>
+	<div class="tab"><table>
+		<tr><th>Gericht</th><th>Zutaten</th></tr>
+		<tr><td>Burger</td><td>Brötchen, Hackfleisch, Gemüse</td></tr>
+		<tr><td>Pommes</td><td>2 Kartoffeln</td></tr>
+		<tr><td>Burger-Menü</td><td>Burger, Pommes</td></tr>
+		<tr><td>Pizza</td><td>Pizzateig, Tomatensoße, Käse</td></tr>
+		<tr><td>Kaffee</td><td>Kaffeebohnen</td></tr>
+	</table></div>
+</article>
+
+<article id="taxifahrer">
+	<h1>Taxifahrer</h1>
+	<aside class="brief"><img src="bilder/taxi_fahrt.jpg" alt="Taxi vor dem Midtown Klinikum"><dl>
+		<dt>Zugang</dt><dd>Frei</dd><dt>Dienst</dt><dd>Taxizentrale</dd><dt>Wagen</dt><dd>DodoTaxi vom Taxistand</dd><dt>Ränge</dt><dd>Aushilfsfahrer, Taxifahrer, Senior-Fahrer, Disponent, Taxiunternehmer</dd></dl></aside>
+	<p class="lead">Fahrgäste rufen dich über die Taxi-App, abgerechnet wird nach Taxameter.</p>
+	<ol>
+		<li>In der Taxizentrale den Dienst beginnen und am Taxistand einen Wagen holen.</li>
+		<li>Eine Anfrage annehmen. Der Weg zum Fahrgast erscheint auf der Straße.</li>
+		<li>Sobald der Fahrgast sitzt: <kbd>X</kbd> → Taxi → Taxameter.</li>
+		<li>Am Ziel das Taxameter anhalten. Die Rechnung geht automatisch aufs Handy des Fahrgasts.</li>
+	</ol>
+	<p>Als Fahrgast öffnest du die Taxi-App, gibst dein Ziel ein und wartest am Straßenrand.</p>
+</article>
+
+<article id="mechaniker">
+	<h1>Mechaniker</h1>
+	<aside class="brief"><img src="bilder/hebebuehne.jpg" alt="Werkstatt mit Hebebühnen"><dl>
+		<dt>Zugang</dt><dd>Frei</dd><dt>Ausrüstung</dt><dd>Werkzeugkasten, Ersatzrad</dd><dt>Ränge</dt><dd>Lehrling, Geselle, Meister, Werkstattleiter</dd></dl></aside>
+	<p class="lead">Du reparierst Autos, baust Tuning ein und hältst die Stromkästen der Stadt am Laufen.</p>
+	<h2>Aufträge der Stadt</h2>
+	<p>Verteilerkästen fallen immer wieder aus. Du bekommst eine Meldung über Funk und siehst den Kasten orange markiert. Mit dem Werkzeugkasten im Inventar reparierst du ihn mit <kbd>E</kbd>.</p>
+	<h2>Kunden</h2>
+	<p>Sieh das Auto an und öffne <kbd>X</kbd> → Werkstatt. Dort kannst du es prüfen, reparieren und tunen. Bezahlt wird per Rechnung aufs Handy.</p>
+	<div class="tab"><table>
+		<tr><th>Tuning</th><th class="zahl">Stufen</th></tr>
+		<tr><td>Motor</td><td class="zahl">3</td></tr>
+		<tr><td>Bremsen</td><td class="zahl">3</td></tr>
+		<tr><td>Fahrwerk</td><td class="zahl">3</td></tr>
+		<tr><td>Reifen (braucht ein Ersatzrad pro Stufe)</td><td class="zahl">2</td></tr>
+	</table></div>
+</article>
+
+<article id="lieferant">
+	<h1>Lieferant</h1>
+	<aside class="brief"><img src="bilder/paketdepot.jpg" alt="Paketannahme und Abholung"><dl>
+		<dt>Firma</dt><dd>Dodo Express</dd><dt>Zugang</dt><dd>Frei</dd><dt>Start</dt><dd>Paketdepot Green Harbor</dd><dt>Ränge</dt><dd>Aushilfe, Kurier, Teamleiter, Logistikleiter</dd></dl></aside>
+	<p class="lead">Du holst Pakete am Hafen ab und bringst sie zu Adressen in der ganzen Stadt.</p>
+	<ol>
+		<li>Im Paketdepot mit <kbd>E</kbd> eine Route annehmen.</li>
+		<li>Der Wegweiser zeigt immer zur nächsten offenen Adresse.</li>
+		<li>Das Paket im Ring an der Haustür mit <kbd>E</kbd> abgeben.</li>
+	</ol>
+	<p>Mit höherem Rang nimmst du mehr Pakete auf einmal mit. Nochmal <kbd>E</kbd> am Depot gibt eine angefangene Route zurück.</p>
+</article>
+
+<article id="muellabfuhr">
+	<h1>Müllabfuhr</h1>
+	<aside class="brief"><img src="bilder/schrottplatz.jpg" alt="Einfahrt zum Hof in Green Harbor"><dl>
+		<dt>Betrieb</dt><dd>Stadtreinigung</dd><dt>Zugang</dt><dd>Frei</dd><dt>Abgabe</dt><dd>Wertstoffhof</dd><dt>Ränge</dt><dd>Müllwerker, Vorarbeiter, Kolonnenführer, Betriebsleiter</dd></dl></aside>
+	<p class="lead">Die Container der Stadt füllen sich von selbst. Du leerst sie, bevor sie überquellen.</p>
+	<ol>
+		<li>Volle Container sind für dich grün markiert.</li>
+		<li>Mit <kbd>E</kbd> leeren, du trägst danach Müllsäcke.</li>
+		<li>Die Säcke am Wertstoffhof mit <kbd>E</kbd> abgeben.</li>
+	</ol>
+	<p>Ein Müllsack wiegt 5 kg. Mit einem Kofferraum schaffst du deutlich mehr pro Tour.</p>
+</article>
+
+<article id="bergarbeiter">
+	<h1>Bergarbeiter</h1>
+	<aside class="brief"><img src="bilder/mine.jpg" alt="Schmelzofen, Raffinerie und Gesteinsbrecher in der Mine"><dl>
+		<dt>Firma</dt><dd>Dodo Mining</dd><dt>Zugang</dt><dd>Frei</dd><dt>Ort</dt><dd>Mine im Norden der Stadt</dd><dt>Ränge</dt><dd>Hauer, Steiger, Obersteiger</dd></dl></aside>
+	<p class="lead">Aus Fels werden Barren: abbauen, zerkleinern, reinigen, schmelzen.</p>
+	<h2>Abbauen</h2>
+	<p>Nimm die Spitzhacke in die Hand, stell dich an eine Ader und halte die linke Maustaste. Jeder dritte Schlag löst einen Brocken. Adern werden nie leer.</p>
+	<figure><img src="bilder/erzader.jpg" alt="Spitzhacke an einer Erzader" loading="lazy"></figure>
+	<h2>Welche Erze du abbauen darfst</h2>
+	<p>Mit jedem Schlag sammelst du Erfahrung. Sie bleibt dir auch nach einem Jobwechsel.</p>
+	<div class="tab"><table>
+		<tr><th>Erz</th><th class="zahl">Schläge insgesamt</th></tr>
+		<tr><td>Kohle, Kupfer</td><td class="zahl">von Anfang an</td></tr>
+		<tr><td>Eisen</td><td class="zahl">1.000</td></tr>
+		<tr><td>Silber</td><td class="zahl">3.000</td></tr>
+		<tr><td>Gold</td><td class="zahl">7.000</td></tr>
+	</table></div>
+	<h2>Vom Brocken zum Barren</h2>
+	<div class="teile">
+		<div><img src="bilder/teile/ore_chunk.png" alt=""><b>1. Brocken</b>Aus der Ader geschlagen</div>
+		<div><img src="bilder/teile/crusher.png" alt=""><b>2. Gesteinsbrecher</b>Macht aus Brocken Kies</div>
+		<div><img src="bilder/teile/refinery.png" alt=""><b>3. Raffinerie</b>Trennt reines Erz vom Kies</div>
+		<div><img src="bilder/teile/smelter.png" alt=""><b>4. Schmelzofen</b>Gießt mit Kohle Barren</div>
+		<div><img src="bilder/teile/ingot.png" alt=""><b>5. Barren</b>Der Metallhandel kauft sie</div>
+	</div>
+	<p>Maschinen, Spitzhacke und Kisten kaufst du im <a href="#esc-shop">Shop</a>. Mit <kbd>E</kbd> befüllst und leerst du die Geräte. Steht eine eigene Kiste daneben, arbeiten sie direkt daraus.</p>
+	<div class="teile">
+		<div><img src="bilder/teile/pickaxe.png" alt=""><b>Spitzhacke</b>Ohne sie geht nichts</div>
+		<div><img src="bilder/teile/gravel_crate.png" alt=""><b>Kieskasten</b>Nimmt nur Kies auf</div>
+		<div><img src="bilder/teile/bar_crate.png" alt=""><b>Barrenkiste</b>Randvoll bringt sie beim Verkauf mehr</div>
+	</div>
+	<p class="merke">Barren darf jeder verkaufen, auch wer sie gestohlen hat. Schließ deine Kisten ab.</p>
+</article>
+
+<article id="obdachloser">
+	<h1>Obdachloser</h1>
+	<p class="lead">Ohne Wohnung und Chef lebst du von der Großzügigkeit der anderen.</p>
+	<div class="teile"><div><img src="bilder/teile/tip_jar.png" alt=""><b>Spendenglas</b>Aus dem Shop, zum Aufstellen</div></div>
+	<ul>
+		<li><b>Betteln:</b> Person ansehen, <kbd>X</kbd> drücken und einen Betrag wählen. Sie entscheidet selbst, ob sie etwas gibt.</li>
+		<li><b>Spendenglas:</b> Wer vorbeikommt, wirft über <kbd>X</kbd> Geld hinein. Du leerst es mit <kbd>E</kbd>.</li>
+		<li><b>Taste <kbd>G</kbd>:</b> Hinhocken und kurz warten. Das Ergebnis lässt sich werfen und hinterlässt Flecken.</li>
+	</ul>
+</article>
+
+<article id="polizei">
+	<h1>Polizei</h1>
+	<aside class="brief"><img src="bilder/wache.jpg" alt="Eingang der Wache 17 in Midtown"><dl>
+		<dt>Zugang</dt><dd>Bewerbung im Discord</dd><dt>Notruf</dt><dd>110</dd><dt>Wachen</dt><dd>Wache 17, Revier 12</dd><dt>Ränge</dt><dd>Anwärter, Polizist, Kommissar, Hauptkommissar, Polizeidirektor</dd></dl></aside>
+	<p class="lead">Streife fahren, Notrufe annehmen, Gesuchte festnehmen.</p>
+	<h2>Dienstbeginn</h2>
+	<ol>
+		<li>Im Ring auf der Wache den Dienst beginnen.</li>
+		<li>In der Waffenkammer die Ausrüstung holen.</li>
+		<li>Im Fuhrpark einen Streifenwagen oder Transporter nehmen, auf dem Dach steht der Hubschrauber.</li>
+	</ol>
+	<figure><img src="bilder/waffenkammer.jpg" alt="Waffenkammer der Wache 17" loading="lazy"><figcaption>Handschellen, Dienstmarke, Dienstwaffe, Taser, Schlagstock und Rammbock</figcaption></figure>
+	<h2>Befugnisse</h2>
+	<p>Alles läuft über <kbd>X</kbd> → Polizei. Was du darfst, hängt vom Rang ab.</p>
+	<ul>
+		<li>Handschellen anlegen, durchsuchen, eskortieren, ins Fahrzeug setzen</li>
+		<li>Ausweis kontrollieren, Waffenschein ausstellen, Dokumente entziehen</li>
+		<li>Bußgeld verhängen, einsperren, illegale Items beschlagnahmen</li>
+		<li>Halter abfragen, Strafzettel schreiben, Fahrzeuge abschleppen</li>
+		<li>Fahndung ausschreiben und aufheben</li>
+	</ul>
+	<h2>Wohnungen durchsuchen</h2>
+	<p>Gehört eine Tür jemandem, braucht der Rammbock einen Durchsuchungsbeschluss. Den beantragst du an der Tür, ein Hauptkommissar oder der Direktor genehmigt ihn. Er gilt zehn Minuten.</p>
+</article>
+
+<article id="rettungsdienst">
+	<h1>Rettungsdienst</h1>
+	<aside class="brief"><img src="bilder/klinik.jpg" alt="Notaufnahme der Klinik in Midtown"><dl>
+		<dt>Zugang</dt><dd>Bewerbung im Discord</dd><dt>Notruf</dt><dd>112</dd><dt>Dienst</dt><dd>Klinik in Midtown</dd><dt>Ränge</dt><dd>Rettungshelfer, Rettungssanitäter, Notfallsanitäter, Notarzt, Ärztlicher Leiter</dd></dl></aside>
+	<p class="lead">Bewusstlose haben fünf Minuten. Du entscheidest, ob sie ihre Sachen behalten.</p>
+	<ul>
+		<li><b>Wiederbeleben</b> mit dem Defibrillator, das dauert ein paar Sekunden.</li>
+		<li><b>Heilen</b> mit Verband oder Erste-Hilfe-Set.</li>
+		<li><b>Untersuchen</b> zeigt dir die Verletzungen.</li>
+		<li><b>Rechnung</b> schickst du dem Patienten aufs Handy.</li>
+	</ul>
+	<p>Ausrüstung liegt in der Klinik bereit, der Rettungswagen steht davor. Notrufe kommen im <a href="#diensttablet">Diensttablet</a> an.</p>
+	<div class="teile">
+		<div><img src="bilder/teile/paddle.png" alt=""><b>Defibrillator</b>Holt Bewusstlose zurück</div>
+	</div>
+</article>
+
+<article id="feuerwehr">
+	<h1>Feuerwehr</h1>
+	<aside class="brief"><img src="bilder/feuerwache.jpg" alt="Feuerwache bei Nacht"><dl>
+		<dt>Zugang</dt><dd>Frei</dd><dt>Notruf</dt><dd>122</dd><dt>Dienst</dt><dd>Feuerwache in Midtown</dd><dt>Ränge</dt><dd>Feuerwehrmann, Brandmeister, Wehrleitung</dd></dl></aside>
+	<p class="lead">Ist jemand im Dienst, brennt es immer wieder irgendwo in der Stadt.</p>
+	<ol>
+		<li>Dienst beginnen und den Feuerlöscher aus der Ausrüstung nehmen.</li>
+		<li>Mit dem Löschfahrzeug zum gemeldeten Brand fahren. Das Tor öffnet sich für dich von selbst.</li>
+		<li>Feuerlöscher in die Hand nehmen, auf das Feuer zielen und die linke Maustaste halten.</li>
+	</ol>
+	<figure><img src="bilder/feuer.jpg" alt="Brand auf einer Kreuzung" loading="lazy"></figure>
+	<p>Mehrere Löscher zusammen sind schneller. Unbeachtete Brände erlöschen nach einer Viertelstunde von selbst.</p>
+</article>
+
+<article id="anwalt">
+	<h1>Anwalt</h1>
+	<p class="lead">Die Kanzlei holt Inhaftierte gegen Kaution aus der Zelle.</p>
+	<div class="tab"><table>
+		<tr><td>Zugang</td><td>Frei</td></tr>
+		<tr><td>Notruf</td><td>115</td></tr>
+		<tr><td>Ränge</td><td>Anwalt, Partner, Kanzleileitung</td></tr>
+	</table></div>
+	<h2>Kaution anbieten</h2>
+	<p>Geh zum Mandanten an die Zelle, sieh ihn an und wähle <kbd>X</kbd> → Kaution anbieten. Stimmt er zu und kann zahlen, ist er sofort frei.</p>
+	<p>Die Kaution beträgt 500 $ plus 150 $ für jede verbleibende Haftminute, höchstens 15.000 $.</p>
+</article>
+
+<article id="buergermeister">
+	<h1>Bürgermeister</h1>
+	<aside class="brief"><img src="bilder/rathaus.jpg" alt="Rathaus von Dodo City"><dl>
+		<dt>Zugang</dt><dd>Wahl</dd><dt>Amtszeit</dt><dd>Eine Stunde</dd><dt>Amtssitz</dt><dd>Rathaus</dd></dl></aside>
+	<p class="lead">Zu jeder vollen Stunde wählt die Stadt neu.</p>
+	<h2>Die Wahl</h2>
+	<ul>
+		<li>Kandidieren und abstimmen geht die ganze Stunde lang unter <kbd>Esc</kbd> → Stadt → Wahl.</li>
+		<li>Jeder hat eine Stimme.</li>
+		<li>Der Sieger braucht mindestens eine Stimme und muss online sein, sonst bleibt das Amt leer.</li>
+		<li>Zweimal direkt hintereinander darf niemand antreten.</li>
+	</ul>
+	<h2>Was das Amt kann</h2>
+	<p>Über das <a href="#diensttablet">Diensttablet</a> erlässt der Bürgermeister Gesetze, verhängt eine Ausgangssperre und steuert die <a href="#bruecke">Union Bridge</a>. Die Gesetze stehen für alle unter <kbd>Esc</kbd> → Stadt.</p>
+	<p>Während einer Ausgangssperre siehst du draußen einen Hinweis. Ein Dach über dem Kopf genügt. Mit der Amtszeit endet auch die Sperre.</p>
+</article>
+
+<article id="dealer">
+	<h1>Dealer</h1>
+	<p class="lead">Nur Dealer bekommen die Geräte für den Anbau im Shop.</p>
+	<p>Wie du vom Samen zum fertigen Block kommst, steht im Artikel <a href="#anbau">Anbau</a>. Verkauft wird auf zwei Wegen:</p>
+	<ul>
+		<li><b><a href="#schwarzmarkt">Schwarzmarkt</a>:</b> nimmt einzelne Gläser.</li>
+		<li><b><a href="#export">Export</a>:</b> nimmt gepresste Blöcke, dafür auf Zeit.</li>
+	</ul>
+</article>
+
+<article id="dieb">
+	<h1>Dieb</h1>
+	<p class="lead">Leise Finger und ein Dietrich sind dein Werkzeug.</p>
+	<ul>
+		<li><b>Taschendiebstahl:</b> Person ansehen, <kbd>X</kbd> → Verbrechen. Drücke <kbd>E</kbd>, wenn der Zeiger im grünen Feld ist. Von hinten ist das Feld größer. Triffst du daneben, merkt es dein Opfer.</li>
+		<li><b>Schlösser knacken:</b> an Türen und Kisten, mit einem Dietrich in der Hand.</li>
+		<li><b>Handschellen knacken:</b> Damit befreist du andere.</li>
+	</ul>
+	<div class="teile"><div><img src="bilder/teile/lockpick.png" alt=""><b>Dietrich</b>Vom Schwarzmarkt, kann abbrechen</div></div>
+	<p>Erwischte Einbrecher landen auf der <a href="#fahndung">Fahndungsliste</a>.</p>
+</article>
+
+<article id="raeuber">
+	<h1>Räuber</h1>
+	<p class="lead">Läden ausrauben geht nur, wenn mindestens zwei Polizisten im Dienst sind.</p>
+	<ol>
+		<li>Mit einer Waffe im Inventar in den Ring des Ladens stellen.</li>
+		<li><kbd>X</kbd> → Verbrechen → Überfallen. Die Polizei bekommt sofort einen Alarm.</li>
+		<li>Eine Minute lang die Stellung halten.</li>
+		<li>Das Geld liegt danach im Ring. Mit <kbd>E</kbd> nimmst du es.</li>
+	</ol>
+	<p>Nach einem Überfall ist die Kasse 20 Minuten lang leer. Räuber können außerdem Schlösser knacken wie ein <a href="#dieb">Dieb</a>.</p>
+</article>
+
+<article id="diensttablet">
+	<h1>Diensttablet</h1>
+	<p class="lead">Mit <kbd>K</kbd> öffnen Polizei, Rettungsdienst, Feuerwehr, Anwälte und der Bürgermeister ihr DodoPad.</p>
+	<figure><img src="bilder/staatsjobs.jpg" alt="Die fünf Staatsjobs im Menü" loading="lazy"><figcaption>Die Staatsjobs unter Esc → Berufe</figcaption></figure>
+	<div class="tab"><table>
+		<tr><td>Einsätze</td><td>Eingegangene Notrufe annehmen und Route starten</td></tr>
+		<tr><td>Fahndung</td><td>Wer gesucht wird und warum</td></tr>
+		<tr><td>Akten</td><td>Frühere Haftstrafen einer Person</td></tr>
+		<tr><td>Personal</td><td>Mitglieder, Ränge und Bewerbungen</td></tr>
+		<tr><td>Lizenzen</td><td>Waffenscheine ausstellen (Polizei)</td></tr>
+		<tr><td>Kasse</td><td>Das Geld der Dienststelle</td></tr>
+		<tr><td>Protokoll</td><td>Wer wann was geändert hat</td></tr>
+	</table></div>
+	<p>Ein Anruf bei 110 oder 112 klingelt zusätzlich beim Kollegen in der Leitstelle.</p>
+</article>
+</section>
+
+<!-- ==================== Geld ==================== -->
+<section class="kat" id="k-geld" data-titel="Geld und Einkaufen" data-bild="bank_halle">
+
+<article id="bank">
+	<h1>Bank und Geldautomaten</h1>
+	<aside class="brief"><img src="bilder/bank.jpg" alt="Metropolis Bank von außen"><dl>
+		<dt>Ort</dt><dd>Metropolis Bank, Central District</dd><dt>Konto</dt><dd>25.000 $ zur Eröffnung</dd><dt>Automaten</dt><dd>12 in der ganzen Stadt</dd></dl></aside>
+	<p class="lead">Geld auf dem Konto kann dir niemand stehlen, und es bringt Zinsen.</p>
+	<p>Am Schalter eröffnest du dein Konto. Die 25.000 $ zahlt dir das Tutorial zurück. Danach kannst du an jedem Automaten einzahlen und abheben und mit der App Dodo Banking überweisen.</p>
+	<h2>Kontostufen</h2>
+	<div class="tab"><table>
+		<tr><th>Stufe</th><th class="zahl">Preis</th><th class="zahl">Höchster Kontostand</th></tr>
+		<tr><td>Basis</td><td class="zahl">25.000 $</td><td class="zahl">100.000 $</td></tr>
+		<tr><td>Gold</td><td class="zahl">50.000 $</td><td class="zahl">250.000 $</td></tr>
+		<tr><td>Platin</td><td class="zahl">100.000 $</td><td class="zahl">ohne Grenze</td></tr>
+	</table></div>
+	<p>Mit jeder Stufe steigen auch die Zinsen. Gutgeschrieben werden sie am Zahltag, alle 15 Minuten.</p>
+	<h2>Rechnungen</h2>
+	<p>Bußgelder, Taxifahrten und Werkstattkosten kommen als Rechnung aufs Handy. Du bezahlst sie in der App Rechnungen.</p>
+	<figure><img src="bilder/tresor.jpg" alt="Tresor der Metropolis Bank" loading="lazy"><figcaption>Der Tresor der Bank</figcaption></figure>
+</article>
+
+<article id="esc-shop">
+	<h1>Shop im Menü</h1>
+	<p class="lead">Unter <kbd>Esc</kbd> → Shop gibt es Geräte, die du selbst aufstellst. Bezahlt wird vom Konto, sonst bar.</p>
+	<p>Nach dem Kauf siehst du eine Vorschau: Mausrad dreht, Linksklick stellt auf, Rechtsklick bricht ab. Über <kbd>X</kbd> verkaufst du ein Gerät wieder.</p>
+	<h2>Sonstiges</h2>
+	<div class="tab"><table>
+		<tr><th>Artikel</th><th>Wofür</th><th class="zahl">Höchstens</th><th class="zahl">Preis</th></tr>
+		<tr><td>Lagerkiste</td><td>Abschließbarer Stauraum</td><td class="zahl"></td><td class="zahl">300 $</td></tr>
+		<tr><td>Boombox</td><td>Musik für unterwegs</td><td class="zahl"></td><td class="zahl">400 $</td></tr>
+		<tr><td>Überwachungskamera</td><td><a href="#kameras">Livebild aufs Handy</a></td><td class="zahl">4</td><td class="zahl">750 $</td></tr>
+		<tr><td>Gelddrucker</td><td><a href="#gelddrucker">Druckt Bargeld</a>, nicht für Staatsjobs</td><td class="zahl">2</td><td class="zahl">150 $</td></tr>
+		<tr><td>Spraydose</td><td><a href="#graffiti">Graffiti</a></td><td class="zahl"></td><td class="zahl">150 $</td></tr>
+		<tr><td>Spendenglas</td><td>Nur für Obdachlose</td><td class="zahl"></td><td class="zahl">50 $</td></tr>
+	</table></div>
+	<h2>Bergbau</h2>
+	<div class="tab"><table>
+		<tr><th>Artikel</th><th class="zahl">Höchstens</th><th class="zahl">Preis</th></tr>
+		<tr><td>Spitzhacke</td><td class="zahl"></td><td class="zahl">50 $</td></tr>
+		<tr><td>Kieskasten</td><td class="zahl"></td><td class="zahl">50 $</td></tr>
+		<tr><td>Barrenkiste</td><td class="zahl"></td><td class="zahl">75 $</td></tr>
+		<tr><td>Gesteinsbrecher</td><td class="zahl">1</td><td class="zahl">300 $</td></tr>
+		<tr><td>Raffinerie</td><td class="zahl">1</td><td class="zahl">450 $</td></tr>
+		<tr><td>Schmelzofen</td><td class="zahl">1</td><td class="zahl">500 $</td></tr>
+	</table></div>
+	<h2>Anbau (nur Dealer)</h2>
+	<div class="tab"><table>
+		<tr><th>Artikel</th><th class="zahl">Höchstens</th><th class="zahl">Preis</th></tr>
+		<tr><td>Topf</td><td class="zahl">12</td><td class="zahl">50 $</td></tr>
+		<tr><td>Blumenerde</td><td class="zahl"></td><td class="zahl">40 $</td></tr>
+		<tr><td>Wasserkanister</td><td class="zahl"></td><td class="zahl">25 $</td></tr>
+		<tr><td>Pflanzenlampe</td><td class="zahl">6</td><td class="zahl">250 $</td></tr>
+		<tr><td>Ersatzbirne</td><td class="zahl"></td><td class="zahl">50 $</td></tr>
+		<tr><td>Generator</td><td class="zahl">2</td><td class="zahl">600 $</td></tr>
+		<tr><td>Benzinkanister</td><td class="zahl"></td><td class="zahl">120 $</td></tr>
+		<tr><td>Batterie</td><td class="zahl">4</td><td class="zahl">150 $</td></tr>
+		<tr><td>Wassertank</td><td class="zahl">2</td><td class="zahl">300 $</td></tr>
+		<tr><td>Pumpe</td><td class="zahl">2</td><td class="zahl">400 $</td></tr>
+		<tr><td>Trockenleine</td><td class="zahl">4</td><td class="zahl">25 $ pro Meter</td></tr>
+		<tr><td>Trimmer</td><td class="zahl">1</td><td class="zahl">700 $</td></tr>
+		<tr><td>Glas</td><td class="zahl"></td><td class="zahl">100 $</td></tr>
+		<tr><td>Presse</td><td class="zahl">1</td><td class="zahl">900 $</td></tr>
+	</table></div>
+</article>
+
+<article id="laeden">
+	<h1>Läden in der Stadt</h1>
+	<p class="lead">In den Ring oder an die Theke stellen, <kbd>E</kbd> drücken, auswählen. In den Läden zahlst du bar.</p>
+	<figure><img src="bilder/laden.jpg" alt="Einkauf im Großhandel" loading="lazy"><figcaption>Großhandel: Zutaten, Taschen und Lagerkisten</figcaption></figure>
+	<div class="tab"><table>
+		<tr><th>Laden</th><th>Sortiment</th></tr>
+		<tr><td>Lebensmittelmarkt, Ost Markt, Deli</td><td>Essen, Getränke und Kleinkram</td></tr>
+		<tr><td>King Fries</td><td>Schnelles Essen</td></tr>
+		<tr><td>Getränkeladen</td><td>Getränke</td></tr>
+		<tr><td>Tankstellen Ost und West</td><td>Snacks rund um die Uhr</td></tr>
+		<tr><td>Großhandel</td><td>Zutaten für Köche, Umhängetasche, Rucksack, Taschenlampe, Lagerkiste</td></tr>
+		<tr><td>Waffenladen</td><td><a href="#waffen">Waffen und Munition</a>, nur mit Waffenschein</td></tr>
+		<tr><td>Metropolis, Urban Outfits</td><td><a href="#kleidung">Kleidung</a></td></tr>
+		<tr><td>Metallhandel</td><td>Kauft Barren an</td></tr>
+	</table></div>
+</article>
+
+<article id="gelddrucker">
+	<h1>Gelddrucker</h1>
+	<p class="lead">Er druckt von allein, solange du online bist. Verboten ist er trotzdem.</p>
+	<div class="teile"><div><img src="bilder/teile/money_printer.png" alt=""><b>Gelddrucker</b>150 $ im Shop, höchstens zwei</div></div>
+	<ul>
+		<li>Mit <kbd>E</kbd> holst du das Geld heraus. Ist der Speicher voll, pausiert der Drucker.</li>
+		<li>Über <kbd>X</kbd> schaltest du ihn aus und ein.</li>
+		<li>Schüsse und Schläge können ihn zerstören, dann ist auch das Geld darin weg.</li>
+		<li>Die Polizei darf ihn beschlagnahmen. Wer in einem Staatsjob arbeitet, kann nicht drucken.</li>
+	</ul>
+</article>
+</section>
+
+<!-- ==================== Fahrzeuge ==================== -->
+<section class="kat" id="k-fahrzeuge" data-titel="Fahrzeuge" data-bild="autohaus">
+
+<article id="fuehrerschein">
+	<h1>Führerschein</h1>
+	<p class="lead">Ohne Führerschein verkauft dir kein Autohaus einen Wagen.</p>
+	<figure><img src="bilder/pruefung.jpg" alt="Frage in der Theorieprüfung" loading="lazy"></figure>
+	<ol>
+		<li>Zur Fahrschule am Rathaus gehen und <kbd>E</kbd> drücken.</li>
+		<li>10.000 $ Prüfungsgebühr zahlen, vom Konto oder bar.</li>
+		<li>Zehn Fragen beantworten. Mit acht richtigen Antworten hast du bestanden.</li>
+	</ol>
+	<p>Wer durchfällt, darf es erneut versuchen und zahlt die Gebühr noch einmal.</p>
+</article>
+
+<article id="autos">
+	<h1>Autos kaufen</h1>
+	<p class="lead">Bei Central Motors und Gebrauchtwagen Hollow drehst du jedes Modell in 3D und wählst den Lack. Fünf Autos darfst du besitzen.</p>
+	<figure><img src="bilder/showroom.jpg" alt="Ausstellungsraum mit einem Diat 500" loading="lazy"></figure>
+	<h2>Kleinwagen und Kompakte</h2>
+	<div class="wagen">
+		<figure><img src="bilder/auto_diat.jpg" alt="Diat 500" loading="lazy"><figcaption><b>Diat 500</b><i>16.900 $</i><br>35 l Tank, 5 Plätze im Kofferraum</figcaption></figure>
+		<figure><img src="bilder/auto_dolo.jpg" alt="DW Dolo" loading="lazy"><figcaption><b>DW Dolo</b><i>21.900 $</i><br>40 l Tank, 7 Plätze im Kofferraum</figcaption></figure>
+		<figure><img src="bilder/auto_dini.jpg" alt="Dini Cooper" loading="lazy"><figcaption><b>Dini Cooper</b><i>28.900 $</i><br>44 l Tank, 5 Plätze im Kofferraum</figcaption></figure>
+	</div>
+	<h2>Limousinen</h2>
+	<div class="wagen">
+		<figure><img src="bilder/auto_passant.jpg" alt="DW Passant" loading="lazy"><figcaption><b>DW Passant</b><i>31.900 $</i><br>66 l Tank, 10 Plätze im Kofferraum</figcaption></figure>
+		<figure><img src="bilder/auto_dercedes.jpg" alt="Dercedes E-Klasse" loading="lazy"><figcaption><b>Dercedes E-Klasse</b><i>41.900 $</i><br>80 l Tank, 8 Plätze im Kofferraum</figcaption></figure>
+	</div>
+	<h2>Transporter</h2>
+	<div class="wagen">
+		<figure><img src="bilder/auto_d6.jpg" alt="DW Transport D6" loading="lazy"><figcaption><b>DW Transport D6</b><i>38.500 $</i><br>70 l Tank, 16 Plätze im Kofferraum</figcaption></figure>
+		<figure><img src="bilder/auto_sprint.jpg" alt="Dercedes Sprint" loading="lazy"><figcaption><b>Dercedes Sprint</b><i>45.900 $</i><br>75 l Tank, 28 Plätze im Laderaum</figcaption></figure>
+	</div>
+	<h2>Sportwagen</h2>
+	<div class="wagen">
+		<figure><img class="frei" src="bilder/teile/dmw_s3.png" alt="DMW S3" loading="lazy"><figcaption><b>DMW S3</b><i>96.500 $</i><br>59 l Tank, 6 Plätze im Kofferraum</figcaption></figure>
+		<figure><img src="bilder/auto_dorsche.jpg" alt="Dorsche 912" loading="lazy"><figcaption><b>Dorsche 912</b><i>129.900 $</i><br>64 l Tank, 4 Plätze im Kofferraum</figcaption></figure>
+		<figure><img src="bilder/auto_dmw.jpg" alt="DMW" loading="lazy"><figcaption><b>DMW</b><i>165.200 $</i><br>59 l Tank, 6 Plätze im Kofferraum</figcaption></figure>
+		<figure><img src="bilder/auto_derrari.jpg" alt="Derrari 489" loading="lazy"><figcaption><b>Derrari 489</b><i>249.900 $</i><br>78 l Tank, 4 Plätze im Kofferraum</figcaption></figure>
+	</div>
+</article>
+
+<article id="fahren">
+	<h1>Fahren, Tanken, Schäden</h1>
+	<p class="lead">Alle Tasten stehen unter <a href="#steuerung">Steuerung</a>, vieles geht auch über <kbd>X</kbd> → Fahrzeug.</p>
+	<h2>Sicher unterwegs</h2>
+	<ul>
+		<li>Schnall dich mit <kbd>C</kbd> an. Ohne Gurt verletzt dich ein Unfall.</li>
+		<li>Der Blinker geht nach dem Abbiegen von selbst aus.</li>
+		<li>Der Tempomat (<kbd>Shift</kbd>) hält dein aktuelles Tempo.</li>
+		<li>Im Auto gibt es ein Radio, das nur die Insassen hören.</li>
+	</ul>
+	<h2>Tanken</h2>
+	<figure><img src="bilder/tankstelle.jpg" alt="Zapfsäulen bei Nacht" loading="lazy"></figure>
+	<p>Motor ausschalten, aussteigen und im Ring an der Zapfsäule <kbd>E</kbd> drücken. Tankstellen gibt es im Westen und im Osten der Stadt.</p>
+	<h2>Wenn etwas kaputtgeht</h2>
+	<ul>
+		<li>Dampf aus der Haube heißt: bald in die Werkstatt. Rauch heißt: sofort.</li>
+		<li>Reifen können platzen. Der <a href="#mechaniker">Mechaniker</a> hilft.</li>
+		<li>Liegt das Auto auf dem Dach, stellst du es über <kbd>X</kbd> → Fahrzeug → Aufrichten wieder auf die Räder.</li>
+		<li>Im Fluss schwimmt ein Auto kurz und geht dann unter. Du tauchst von selbst auf, der Wagen landet mit Motorschaden in der Garage.</li>
+	</ul>
+</article>
+
+<article id="garage">
+	<h1>Garage und Schlüssel</h1>
+	<aside class="brief"><img src="bilder/tiefgarage.jpg" alt="Tiefgarage mit freien Plätzen"><dl>
+		<dt>Garagen</dt><dd>Union Garage, Garagen Central, Hillside, Sleeping Hollow, Green Harbor, Garage am Kai</dd></dl></aside>
+	<p class="lead">Aussteigen, zum Ring gehen, <kbd>E</kbd> drücken: So parkst du ein und wieder aus.</p>
+	<ul>
+		<li>Steht dein Auto irgendwo in der Stadt, holt es die Garage für 500 $ zurück.</li>
+		<li>Verlassene Autos kommen nach 30 Minuten von allein in deine Garage, Wracks nach 10 Minuten.</li>
+		<li>Hat die Polizei abgeschleppt, kostet das Auslösen 1.000 $.</li>
+	</ul>
+	<h2>Schlüssel</h2>
+	<div class="handys"><figure><img src="bilder/handy_schluessel.jpg" alt="App Schlüssel mit einem Auto" loading="lazy"><figcaption>App Schlüssel</figcaption></figure></div>
+	<p>Autoschlüssel gibt es nur digital in der App Schlüssel. Dort schließt du ab und auf und teilst den Schlüssel mit Leuten in deiner Nähe.</p>
+	<h2>Peilsender</h2>
+	<p>Für 80.000 $ baut die Garage einen GPS-Peilsender ein. Danach siehst du dein Auto jederzeit auf der Karte.</p>
+</article>
+
+<article id="hubschrauber">
+	<h1>Hubschrauber</h1>
+	<aside class="brief"><img src="bilder/hubschrauber.jpg" alt="Hubschrauber über dem Fluss"><dl>
+		<dt>Verkauf</dt><dd>Heliport Green Harbor</dd><dt>Hangars</dt><dd>Midtown, Green Harbor, Union Pier</dd><dt>Treibstoff</dt><dd>Flugbenzin in Green Harbor</dd></dl></aside>
+	<p class="lead">Lässt du alle Tasten los, schwebt er auf der Stelle.</p>
+	<ul>
+		<li>Steigt der Pilot in der Luft aus, landet der Hubschrauber selbst.</li>
+		<li>Fällt der Motor aus, bremst der Rotor den Fall. Mit Gefühl kommst du heil herunter.</li>
+		<li>Berührt der Rotor eine Wand, nimmt er schweren Schaden.</li>
+	</ul>
+	<div class="wagen" style="clear:both">
+		<figure><img src="bilder/auto_d44.jpg" alt="Dobinson D44" loading="lazy"><figcaption><b>Dobinson D44</b><i>389.900 $</i><br>120 l Tank, 8 Plätze im Gepäckfach</figcaption></figure>
+		<figure><img src="bilder/auto_dabri.jpg" alt="Dabri GT" loading="lazy"><figcaption><b>Dabri GT</b><i>649.900 $</i><br>170 l Tank, 5 Plätze im Gepäckfach</figcaption></figure>
+	</div>
+</article>
+
+<article id="dienstfahrzeuge">
+	<h1>Dienstfahrzeuge</h1>
+	<p class="lead">Wer im Dienst ist, holt sich am Fuhrpark einen Wagen. Zum Dienstende geht er zurück.</p>
+	<div class="wagen">
+		<figure><img src="bilder/auto_polizei.jpg" alt="Streifenwagen" loading="lazy"><figcaption><b>Streifenwagen</b>Polizei</figcaption></figure>
+		<figure><img src="bilder/auto_polizei_van.jpg" alt="Polizei-Transporter" loading="lazy"><figcaption><b>Transporter</b>Polizei</figcaption></figure>
+		<figure><img src="bilder/auto_polizei_heli.jpg" alt="Polizeihubschrauber" loading="lazy"><figcaption><b>Polizeihubschrauber</b>Polizei, mit Suchscheinwerfer</figcaption></figure>
+		<figure><img src="bilder/auto_rtw.jpg" alt="Rettungswagen" loading="lazy"><figcaption><b>Rettungswagen</b>Rettungsdienst</figcaption></figure>
+		<figure><img src="bilder/auto_feuerwehr.jpg" alt="Löschfahrzeug DAN TGM" loading="lazy"><figcaption><b>DAN TGM Löschfahrzeug</b>Feuerwehr</figcaption></figure>
+		<figure><img src="bilder/auto_taxi.jpg" alt="DodoTaxi" loading="lazy"><figcaption><b>DodoTaxi</b>Taxifahrer</figcaption></figure>
+	</div>
+	<p>Mit <kbd>G</kbd> schaltest du bei Einsatzfahrzeugen der Reihe nach Blaulicht, Sirene und wieder aus.</p>
+</article>
+</section>
+
+<!-- ==================== Handy ==================== -->
+<section class="kat" id="k-handy" data-titel="Handy" data-bild="kat_handy">
+
+<article id="handy">
+	<h1>Handy und Apps</h1>
+	<p class="lead">Mit <kbd>P</kbd> holst du dein DodoPhone heraus. Weitere Apps lädst du kostenlos im App Store.</p>
+	<div class="handys">
+		<figure><img src="bilder/handy_apps.jpg" alt="App Store auf dem DodoPhone"><figcaption>App Store</figcaption></figure>
+		<figure><img src="bilder/handy_notruf.jpg" alt="Notruf-App mit Polizei, Rettungsdienst, Feuerwehr und Anwalt"><figcaption>Notruf</figcaption></figure>
+	</div>
+	<div class="tab"><table>
+		<tr><th>App</th><th>Wofür</th></tr>
+		<tr><td>Telefon</td><td>Anrufe, Videoanrufe und Kontakte. Kontaktkarten teilst du mit Leuten in der Nähe.</td></tr>
+		<tr><td>Pieps</td><td>Nachrichten und Bilder</td></tr>
+		<tr><td>Notruf</td><td><a href="#notruf">Polizei, Rettung, Feuerwehr und Anwalt</a></td></tr>
+		<tr><td>GPS</td><td><a href="#gps">Karte und Navigation</a></td></tr>
+		<tr><td>Dodo Banking</td><td>Kontostand und Überweisungen</td></tr>
+		<tr><td>Rechnungen</td><td>Offene Rechnungen bezahlen</td></tr>
+		<tr><td>Wallet</td><td>Bankkarte, Ausweis und Führerschein</td></tr>
+		<tr><td>Schlüssel</td><td>Autos und Türen, auch zum Teilen</td></tr>
+		<tr><td>Taxi</td><td>Einen Fahrer rufen</td></tr>
+		<tr><td>Kamera, Galerie</td><td>Fotos aufnehmen und verschicken</td></tr>
+		<tr><td>Werbung</td><td>Anzeige für alle: 1.000 $ mit Text, 2.500 $ mit Bild</td></tr>
+		<tr><td>DodoSpy</td><td><a href="#kameras">Bilder deiner Überwachungskameras</a></td></tr>
+		<tr><td>Gang</td><td><a href="#gang-gruenden">Mitglieder, Kasse, Diplomatie</a></td></tr>
+		<tr><td>Kalender, Notizen, Rechner, Wetter</td><td>Die üblichen Helfer</td></tr>
+	</table></div>
+	<h2>Einstellungen</h2>
+	<p>Dort legst du Profilbild und Größe des Handys fest, schaltest es lautlos oder in den Flugmodus und unterdrückst deine Nummer.</p>
+</article>
+
+<article id="notruf">
+	<h1>Notruf</h1>
+	<p class="lead">Vier Nummern, ein Knopfdruck. Dein Standort wird automatisch mitgeschickt.</p>
+	<div class="tab"><table>
+		<tr><th>Nummer</th><th>Wer kommt</th><th>Wann</th></tr>
+		<tr><td>110</td><td>Polizei</td><td>Überfall, Einbruch, Streit</td></tr>
+		<tr><td>112</td><td>Rettungsdienst</td><td>Verletzte und Bewusstlose</td></tr>
+		<tr><td>122</td><td>Feuerwehr</td><td>Brände</td></tr>
+		<tr><td>115</td><td>Anwalt</td><td>Festgenommen oder in Haft</td></tr>
+	</table></div>
+	<p>In der App Notruf beschreibst du kurz, was los ist, und siehst, ob jemand unterwegs ist. Hat es sich erledigt, ziehst du den Notruf zurück.</p>
+	<p>Bewusstlose haben einen eigenen Notruf-Knopf in der Bildschirmmitte.</p>
+</article>
+
+<article id="gps">
+	<h1>GPS</h1>
+	<p class="lead">Ziel antippen, losfahren: Die blaue Linie liegt direkt auf der Straße.</p>
+	<figure><img src="bilder/handy_gps.jpg" alt="Karte mit eingezeichneter Route"></figure>
+	<ul>
+		<li>Die Liste sortiert alle Orte nach Bereichen, von Bank bis Tankstelle.</li>
+		<li>Eigene Punkte setzt du frei auf der Karte und speicherst sie.</li>
+		<li>Autos mit <a href="#garage">Peilsender</a> erscheinen als Punkt.</li>
+		<li>Deine Position kannst du mit anderen teilen.</li>
+	</ul>
+</article>
+</section>
+
+<!-- ==================== Verbrechen und Justiz ==================== -->
+<section class="kat" id="k-recht" data-titel="Verbrechen und Justiz" data-bild="zellen">
+
+<article id="fahndung">
+	<h1>Fahndung</h1>
+	<p class="lead">Straftaten bringen dich auf die Fahndungsliste. Je höher die Stufe, desto länger suchen sie dich.</p>
+	<div class="tab"><table>
+		<tr><th>Tat</th><th class="zahl">Stufen</th></tr>
+		<tr><td>Beim Einbruch Alarm ausgelöst</td><td class="zahl">2</td></tr>
+		<tr><td>Handschellen geknackt</td><td class="zahl">2</td></tr>
+		<tr><td>Laden überfallen</td><td class="zahl">3</td></tr>
+	</table></div>
+	<ul>
+		<li>Mehr als fünf Stufen gibt es nicht. Auch die Polizei kann eine Fahndung ausschreiben.</li>
+		<li>Jede Stufe hält zwölf Minuten, insgesamt höchstens eine Stunde. Danach verfällt die Fahndung.</li>
+		<li>Wer seine Haft absitzt, ist danach nicht mehr gesucht.</li>
+	</ul>
+</article>
+
+<article id="haft">
+	<h1>Festnahme, Haft und Bußgeld</h1>
+	<aside class="brief"><img src="bilder/zellen.jpg" alt="Zellentrakt der Wache"><dl>
+		<dt>Zellen</dt><dd>Wache 17, Revier 12</dd><dt>Höchststrafe</dt><dd>60 Minuten</dd><dt>Früher raus</dt><dd>Kaution über einen Anwalt</dd></dl></aside>
+	<p class="lead">In Handschellen kannst du weder rennen noch etwas benutzen.</p>
+	<ul>
+		<li>Bei der Durchsuchung nimmt dir die Polizei illegale Items ab.</li>
+		<li>Meldest du dich in Handschellen ab, sitzt du beim nächsten Beitritt fünf Minuten in der Zelle.</li>
+		<li>Die Haftzeit läuft nur, solange du online bist.</li>
+		<li>Einen <a href="#anwalt">Anwalt</a> erreichst du unter 115.</li>
+	</ul>
+	<h2>Übliche Bußgelder</h2>
+	<div class="tab"><table>
+		<tr><th>Verstoß</th><th class="zahl">Bußgeld</th></tr>
+		<tr><td>Falschparken</td><td class="zahl">100 $</td></tr>
+		<tr><td>Ruhestörung</td><td class="zahl">150 $</td></tr>
+		<tr><td>Zu schnell gefahren</td><td class="zahl">250 $</td></tr>
+		<tr><td>Rote Ampel überfahren</td><td class="zahl">300 $</td></tr>
+		<tr><td>Beamtenbeleidigung</td><td class="zahl">500 $</td></tr>
+	</table></div>
+	<p>Die Polizei kann davon abweichen. Bezahlt wird in der App Rechnungen.</p>
+</article>
+
+<article id="anbau">
+	<h1>Anbau</h1>
+	<p class="lead">Vom Samen zum Block. Die Geräte kaufen nur <a href="#dealer">Dealer</a>, und je sorgfältiger du arbeitest, desto besser wird die Qualität.</p>
+	<h2>Pflanzen</h2>
+	<div class="teile">
+		<div><img src="bilder/teile/pot.png" alt=""><b>Topf</b>Ein Samen pro Topf</div>
+		<div><img src="bilder/teile/soil.png" alt=""><b>Blumenerde</b>Zuerst einfüllen</div>
+		<div><img src="bilder/teile/water.png" alt=""><b>Wasserkanister</b>Erde bleibt etwa vier Minuten feucht</div>
+		<div><img src="bilder/teile/lamp.png" alt=""><b>Pflanzenlampe</b>Zu nah verbrennt sie die Pflanze</div>
+		<div><img src="bilder/teile/bulb.png" alt=""><b>Ersatzbirne</b>Eine Birne hält 90 Minuten</div>
+	</div>
+	<ol>
+		<li>Erde in den Topf füllen, gießen und einen Hanfsamen vom Schwarzmarkt einsetzen.</li>
+		<li>Eine Lampe mit etwas Abstand darüberstellen und mit Strom versorgen.</li>
+		<li>Nach gut zehn Minuten ist die Pflanze reif. Du erntest Zweig für Zweig.</li>
+	</ol>
+	<p>Die Karte am Fadenkreuz zeigt dir bei jedem Gerät, was gerade fehlt.</p>
+	<h2>Strom und Wasser</h2>
+	<div class="teile">
+		<div><img src="bilder/teile/generator.png" alt=""><b>Generator</b>Läuft 30 Minuten pro Tankfüllung</div>
+		<div><img src="bilder/teile/fuel.png" alt=""><b>Benzinkanister</b>Für den Generator</div>
+		<div><img src="bilder/teile/battery.png" alt=""><b>Batterie</b>Leise, hält 25 Minuten</div>
+		<div><img src="bilder/teile/water_tank.png" alt=""><b>Wassertank</b>Füllt sich in 20 Minuten selbst</div>
+		<div><img src="bilder/teile/pump.png" alt=""><b>Pumpe</b>Gießt Töpfe aus dem Tank, braucht Strom</div>
+	</div>
+	<h2>Verarbeiten</h2>
+	<div class="teile">
+		<div><img src="bilder/teile/branch.png" alt=""><b>1. Zweig</b>Fünf Minuten auf die Trockenleine</div>
+		<div><img src="bilder/teile/trimmer.png" alt=""><b>2. Trimmer</b>Trockene Zweige und leere Gläser hinein</div>
+		<div><img src="bilder/teile/jar.png" alt=""><b>3. Glas</b>Fertig für den Schwarzmarkt</div>
+		<div><img src="bilder/teile/press.png" alt=""><b>4. Presse</b>Macht aus acht Gläsern einen Block</div>
+		<div><img src="bilder/teile/weed_block.png" alt=""><b>5. Block</b>Ware für den Export</div>
+	</div>
+	<p class="merke">Die Polizei darf jedes Gerät beschlagnahmen. Eine Wohnung mit abgeschlossener Tür ist sicherer als ein Hinterhof.</p>
+</article>
+
+<article id="schwarzmarkt">
+	<h1>Schwarzmarkt</h1>
+	<p class="lead">Dietriche und Hanfsamen gibt es nur hier. Wo er liegt, verrät dir keine Karte.</p>
+	<p>Frag dich durch, irgendwer in der Stadt weiß es. Bezahlt wird bar. Dealer werden hier ihre Gläser los, bessere Qualität bringt mehr. Mehr als eine bestimmte Menge pro Tag nimmt der Händler nicht ab.</p>
+	<div class="teile">
+		<div><img src="bilder/teile/lockpick.png" alt=""><b>Dietrich</b>Für Schlösser und Handschellen</div>
+		<div><img src="bilder/teile/jar.png" alt=""><b>Glas Gras</b>Kauft der Händler an</div>
+	</div>
+</article>
+
+<article id="export">
+	<h1>Export</h1>
+	<p class="lead">Für größere Mengen: Das Exportbüro kauft Blöcke, wenn du pünktlich lieferst.</p>
+	<ol>
+		<li>Im Exportbüro mit <kbd>E</kbd> nach einem Auftrag fragen und annehmen.</li>
+		<li>Innerhalb von 15 Minuten die verlangten Blöcke zum genannten Treffpunkt bringen.</li>
+		<li>In der Abwurfzone <kbd>E</kbd> drücken. Du bekommst Bargeld nach Qualität.</li>
+	</ol>
+	<p>Wer zu spät kommt, bekommt weniger. Du kannst immer nur einen Auftrag gleichzeitig haben.</p>
+	<figure><img src="bilder/hafen.jpg" alt="Hafen von Dodo City" loading="lazy"></figure>
+</article>
+
+<article id="waffen">
+	<h1>Waffen</h1>
+	<aside class="brief"><img src="bilder/waffe.jpg" alt="Waffe in der Hand"><dl>
+		<dt>Kaufen</dt><dd>Waffenladen</dd><dt>Nötig</dt><dd>Waffenschein der Polizei</dd></dl></aside>
+	<p class="lead">Den Waffenschein bekommst du bei der Polizei. Ohne ihn verkauft dir der Waffenladen nichts.</p>
+	<div class="tab"><table>
+		<tr><th>Waffe</th><th>Munition</th><th class="zahl">Magazin</th></tr>
+		<tr><td>M1911</td><td>.45</td><td class="zahl">7</td></tr>
+		<tr><td>Glock 19</td><td>9 mm</td><td class="zahl">15</td></tr>
+		<tr><td>MP5</td><td>9 mm</td><td class="zahl">30</td></tr>
+		<tr><td>M4A1</td><td>5,56 mm</td><td class="zahl">30</td></tr>
+		<tr><td>AK-47</td><td>7,62 mm</td><td class="zahl">30</td></tr>
+		<tr><td>M700</td><td>7,62 mm</td><td class="zahl">5</td></tr>
+		<tr><td>M4 Schrotflinte</td><td>Kaliber 12</td><td class="zahl">6</td></tr>
+	</table></div>
+	<p>Dazu kommen Messer und Granate. Dienstwaffe, Taser und Schlagstock hat nur die Polizei.</p>
+</article>
+</section>
+
+<!-- ==================== Gangs ==================== -->
+<section class="kat" id="k-gangs" data-titel="Gangs" data-bild="graffiti">
+
+<article id="gang-gruenden">
+	<h1>Gang gründen und führen</h1>
+	<p class="lead">10.000 $ in bar, ein Name, ein Kürzel, eine Farbe: Mehr braucht es nicht.</p>
+	<p>Alles läuft über die App Gang. Neue Leute lädst du ein, indem du sie ansiehst und <kbd>X</kbd> → Gang wählst. Bis zu 30 Mitglieder sind möglich.</p>
+	<h2>Ränge</h2>
+	<p>Am Anfang gibt es Anwärter, Mitglied, Vertrauter, Rechte Hand und Boss. Du kannst sie umbenennen, eigene anlegen und für jeden festlegen, was er darf:</p>
+	<ul>
+		<li>Gangchat und Gangfunk (<kbd>N</kbd> halten)</li>
+		<li>Ins Lager legen und daraus nehmen</li>
+		<li>Geld aus der Kasse auszahlen</li>
+		<li>Einladen, befördern und rauswerfen</li>
+	</ul>
+</article>
+
+<article id="gang-lager">
+	<h1>Lager und Kasse</h1>
+	<aside class="brief"><img src="bilder/versteck.jpg" alt="Versteck einer Gang"><dl>
+		<dt>Orte</dt><dd>Containerhof, Rail Street</dd></dl></aside>
+	<p class="lead">An beiden Lagern liegt derselbe Bestand, egal wo du etwas ablegst.</p>
+	<p>Geh in den Ring und drücke <kbd>E</kbd>. Items legst du ins Lager, Bargeld in die Kasse. Wer etwas herausnehmen darf, bestimmt der Rang.</p>
+</article>
+
+<article id="diplomatie">
+	<h1>Diplomatie und Ermittlungsdruck</h1>
+	<p class="lead">Gangs sind sich erst einmal egal. Alles andere handelt ihr in der App aus.</p>
+	<div class="tab"><table>
+		<tr><td>Neutral</td><td>Der Anfangszustand</td></tr>
+		<tr><td>Bündnis</td><td>Beide Seiten müssen zustimmen</td></tr>
+		<tr><td>Rivalität</td><td>Kann eine Gang allein erklären</td></tr>
+		<tr><td>Krieg</td><td>Folgt auf eine Rivalität, die andere Gang muss annehmen</td></tr>
+		<tr><td>Waffenstillstand</td><td>Beendet einen Krieg</td></tr>
+	</table></div>
+	<h2>Ermittlungsdruck</h2>
+	<p>Begeht ein Mitglied Straftaten, schaut die Polizei auf die ganze Gang. Der Druck geht von Stufe 0 bis 5. Haltet ihr still, sinkt er alle 30 Minuten um eine Stufe.</p>
+</article>
+
+<article id="graffiti">
+	<h1>Graffiti</h1>
+	<aside class="brief"><img src="bilder/graffiti.jpg" alt="Graffiti an einer Wand"><dl>
+		<dt>Werkzeug</dt><dd>Spraydose, 150 $ im Shop</dd><dt>Höchstens</dt><dd>12 pro Gang</dd></dl></aside>
+	<p class="lead">Mit der Spraydose markiert ihr Wände in eurer Gangfarbe.</p>
+	<p>Nimm die Dose in die Hand, sieh eine freie Wand an und halte die linke Maustaste. Die Tags bleiben auch nach einem Serverneustart, bis jemand sie entfernt. Die Polizei darf das.</p>
+</article>
+</section>
+
+<!-- ==================== Wohnen und Bauen ==================== -->
+<section class="kat" id="k-wohnen" data-titel="Wohnen und Bauen" data-bild="wohnung">
+
+<article id="wohnungen">
+	<h1>Türen und Wohnungen</h1>
+	<p class="lead">Sieh eine freie Tür an und drücke <kbd>X</kbd> → Kaufen. Du bekommst gleich die ganze Wohnung. Drei Immobilien darfst du gleichzeitig haben.</p>
+	<figure><img src="bilder/wohnung.jpg" alt="Möblierte Wohnung" loading="lazy"></figure>
+	<div class="tab"><table>
+		<tr><th>Objekt</th><th class="zahl">Preis</th></tr>
+		<tr><td>Meridian Loft 1 bis 4</td><td class="zahl">je 1.000 $</td></tr>
+		<tr><td>Stadthaus 121 bis 126</td><td class="zahl">je 900 $</td></tr>
+		<tr><td>Red Room</td><td class="zahl">900 $</td></tr>
+		<tr><td>Café am Kai, Pfandhaus, Apotheke</td><td class="zahl">je 500 $</td></tr>
+		<tr><td>Papierladen, Plattenladen, Blumenladen, Vinyl Ost</td><td class="zahl">je 400 $</td></tr>
+		<tr><td>Astor-Wohnungen 1 bis 6, West und Ost</td><td class="zahl">je 300 $</td></tr>
+		<tr><td>Hillside-Wohnungen</td><td class="zahl">je 250 $</td></tr>
+	</table></div>
+	<p class="merke">Die Wohnung gehört dir, solange du auf dem Server bist. Verlässt du ihn, wird sie wieder frei.</p>
+	<h2>Schlüssel</h2>
+	<div class="teile"><div><img src="bilder/teile/keys.png" alt=""><b>Schlüsselbund</b>Hat jeder von Anfang an</div></div>
+	<p>Schlüssel in die Hand nehmen und Linksklick: Das Schloss geht auf oder zu. Das ganze Haus auf einmal schließt du in der App Schlüssel ab, und dort teilst du deine Türen auch mit der Gang.</p>
+	<p>Vor fremden Türen hilft <kbd>X</kbd> → Anklopfen.</p>
+</article>
+
+<article id="props">
+	<h1>Props und Physgun</h1>
+	<p class="lead">Mit <kbd>Q</kbd> stellst du Möbel und Deko auf, mit der Physgun (<kbd>T</kbd>) rückst du sie zurecht.</p>
+	<figure><img src="bilder/physgun.jpg" alt="Physgun hält ein Prop" loading="lazy"></figure>
+	<ul>
+		<li>30 Props darf jeder aufstellen, mit <a href="#premium">Premium</a> 45.</li>
+		<li>Nur du und deine Freunde können deine Props bewegen.</li>
+		<li>Verlässt du den Server, verschwinden sie. Beim nächsten Beitritt stehen sie wieder an ihrem Platz.</li>
+		<li>Props lassen sich nicht werfen und verletzen niemanden.</li>
+	</ul>
+</article>
+
+<article id="kameras">
+	<h1>Überwachungskameras</h1>
+	<p class="lead">Vier Kameras kannst du anbringen und ihr Bild jederzeit auf dem Handy ansehen.</p>
+	<div class="teile"><div><img src="bilder/teile/security_camera.png" alt=""><b>Kamera</b>750 $ im Shop</div></div>
+	<ol>
+		<li>Kamera unter <kbd>Esc</kbd> → Shop kaufen und an Wand, Decke oder Boden setzen.</li>
+		<li>Mit der Physgun ausrichten.</li>
+		<li>In der App DodoSpy das Livebild öffnen.</li>
+	</ol>
+	<p>Ein Bewegungsmelder kostet 5.000 $ pro Kamera. Er schickt dir eine Nachricht, sobald jemand ins Bild läuft.</p>
+</article>
+
+<article id="kisten-lager">
+	<h1>Lagerkiste und Boombox</h1>
+	<p class="lead">Zwei Kleinigkeiten, die in keiner Wohnung fehlen sollten.</p>
+	<p><b>Lagerkiste:</b> 300 $, abschließbar. Mit einem Dietrich kommt trotzdem jemand hinein, also stell sie hinter eine verschlossene Tür.</p>
+	<p><b>Boombox:</b> 400 $. Sie spielt Radiosender für alle in der Nähe. Sender und Lautstärke wählst du mit <kbd>E</kbd>.</p>
+</article>
+</section>
+
+<!-- ==================== Belohnungen ==================== -->
+<section class="kat" id="k-belohnungen" data-titel="Belohnungen" data-bild="battlepass">
+
+<article id="tagesbonus">
+	<h1>Tagesbonus</h1>
+	<p class="lead">Einmal am Tag unter <kbd>Esc</kbd> → Belohnungen abholen. Am siebten Tag gibt es am meisten.</p>
+	<div class="tab"><table>
+		<tr><th>Tag</th><th class="zahl">Belohnung</th></tr>
+		<tr><td>1</td><td class="zahl">500 $</td></tr>
+		<tr><td>2</td><td class="zahl">1 Kiste</td></tr>
+		<tr><td>3</td><td class="zahl">1.000 $</td></tr>
+		<tr><td>4</td><td class="zahl">1.500 $</td></tr>
+		<tr><td>5</td><td class="zahl">2 Kisten</td></tr>
+		<tr><td>6</td><td class="zahl">2.000 $</td></tr>
+		<tr><td>7</td><td class="zahl">5.000 $</td></tr>
+	</table></div>
+	<p>Mit <a href="#premium">Premium</a> fällt die Woche größer aus: zusammen 15.000 $ und fünf Kisten.</p>
+</article>
+
+<article id="battle-pass">
+	<h1>Battle Pass</h1>
+	<p class="lead">Season 1 heißt „Herzbrecher“ und hat 50 Level. Er ist für alle kostenlos.</p>
+	<figure><img src="bilder/battlepass.jpg" alt="Battle Pass mit Belohnungen" loading="lazy"></figure>
+	<h2>So steigst du auf</h2>
+	<p>Jedes Level braucht 500 XP. Die sammelst du nebenbei:</p>
+	<ul>
+		<li>mit Geld, das du verdienst</li>
+		<li>alle 15 Minuten Spielzeit: 25 XP</li>
+		<li>Tagesaufgabe: 100 XP</li>
+		<li>Wochenaufgabe: 500 XP</li>
+	</ul>
+	<h2>Belohnungen</h2>
+	<p>Auf jedem fünften Level wartet etwas zum Anziehen oder ein neuer Emote, dazwischen Geld und Kisten.</p>
+	<div class="tab"><table>
+		<tr><th>Level</th><th>Belohnung</th></tr>
+		<tr><td>5</td><td>Emote Salutieren</td></tr>
+		<tr><td>10</td><td>Cap Blau-Weiß</td></tr>
+		<tr><td>20</td><td>Daunenjacke Blau</td></tr>
+		<tr><td>30</td><td>Rennhelm</td></tr>
+		<tr><td>40</td><td>Daunenjacke Orange</td></tr>
+		<tr><td>50</td><td>Outfit Herzbrecher</td></tr>
+	</table></div>
+</article>
+
+<article id="kisten">
+	<h1>Kisten</h1>
+	<p class="lead">Eine Kiste kostet 1.000 $. Du bekommst sie auch über Tagesbonus, Battle Pass und den Jackpot im Casino.</p>
+	<div class="teile"><div><img src="bilder/teile/pass_crate.png" alt=""><b>Kiste</b>Öffnen unter Esc → Belohnungen</div></div>
+	<p>Darin steckt eines von diesen Dingen:</p>
+	<ul>
+		<li>Geld</li>
+		<li>Designs für dein Messer</li>
+		<li>Kleidung, die es in keinem Laden gibt</li>
+		<li>ein Diat 500, der direkt in deiner Garage steht</li>
+	</ul>
+	<p>Kleidung ist danach dauerhaft <a href="#kleidung">freigeschaltet</a>. Ziehst du ein Teil doppelt, bekommst du stattdessen 500 $.</p>
+</article>
+
+<article id="premium">
+	<h1>Premium</h1>
+	<p class="lead">Premium macht das Spiel bequemer und bunter, aber niemanden stärker.</p>
+	<ul>
+		<li>Größerer Tagesbonus</li>
+		<li>Platz für acht statt fünf Autos</li>
+		<li>45 statt 30 Props</li>
+		<li>Abzeichen am Namen und eigene Strahlfarbe für die Physgun</li>
+		<li>Zehn besondere Autolacke: Jade, Flieder, Kupfer, Eisblau, Bordeaux, Limette, Champagner, Petrol, Himbeere, Mitternacht</li>
+	</ul>
+	<p>Bei Lohn, Waffen, Leben oder Kisten gibt es keinen Vorteil. Wie lange dein Premium noch läuft, steht unter <kbd>Esc</kbd> → Premium.</p>
+</article>
+</section>
+
+<!-- ==================== Die Stadt ==================== -->
+<section class="kat" id="k-stadt" data-titel="Die Stadt" data-bild="stadt_tag">
+
+<article id="viertel">
+	<h1>Karte und Viertel</h1>
+	<p class="lead">Dodo City besteht aus sechs Vierteln, geteilt durch einen Fluss.</p>
+	<figure><img src="bilder/karte.jpg" alt="Karte von Dodo City von oben"><figcaption>Dodo City von oben</figcaption></figure>
+	<h2>Midtown</h2>
+	<p>Das Zentrum: Rathaus mit Fahrschule, Klinik, Wache 17, Feuerwache und ein Park mit Brunnen.</p>
+	<h2>Central District</h2>
+	<p>Einkaufen und Ausgehen: Central Motors, Metropolis Bank, Mall, King Fries und das Kino ORION.</p>
+	<h2>Lower East Side</h2>
+	<p>Kirche, kleine Läden, Wohnblocks, der Kai und eine Tankstelle.</p>
+	<h2>Sleeping Hollow</h2>
+	<p>Reihenhäuser unter der Hochbahn, Revier 12, Gebrauchtwagen und eine Villa.</p>
+	<h2>Hillside</h2>
+	<p>Werkstatt, günstige Wohnungen, die Rail Street und der Red Room.</p>
+	<h2>Green Harbor</h2>
+	<p>Hafen und Industrie: Lagerhallen, Paketdepot, Schrottplatz und Heliport.</p>
+	<div class="zwei">
+		<figure><img src="bilder/brunnen.jpg" alt="Park mit Brunnen in Midtown" loading="lazy"><figcaption>Park in Midtown</figcaption></figure>
+		<figure><img src="bilder/mall.jpg" alt="Einkaufszentrum" loading="lazy"><figcaption>Mall im Central District</figcaption></figure>
+		<figure><img src="bilder/kirche.jpg" alt="Kirche" loading="lazy"><figcaption>Kirche in der Lower East Side</figcaption></figure>
+		<figure><img src="bilder/container.jpg" alt="Containerhof" loading="lazy"><figcaption>Containerhof in Green Harbor</figcaption></figure>
+	</div>
+</article>
+
+<article id="freizeit">
+	<h1>Freizeit</h1>
+	<p class="lead">Nach Feierabend: Kino, Tanzfläche oder ein paar Körbe.</p>
+	<div class="zwei">
+		<figure><img src="bilder/redroom.jpg" alt="Tanzfläche im Red Room" loading="lazy"><figcaption><b>Red Room</b>, Hillside: Tanzfläche, Bar und ein DJ-Pult für Licht, Farben und Nebel</figcaption></figure>
+		<figure><img src="bilder/kinosaal.jpg" alt="Kinosaal" loading="lazy"><figcaption><b>Kino ORION</b>, Central District</figcaption></figure>
+		<figure><img src="bilder/bar.jpg" alt="Bar" loading="lazy"><figcaption><b>Bar</b></figcaption></figure>
+		<figure><img src="bilder/basketball.jpg" alt="Basketballplatz" loading="lazy"><figcaption><b>Basketballplatz</b></figcaption></figure>
+		<figure><img src="bilder/boxclub.jpg" alt="Boxclub" loading="lazy"><figcaption><b>Boxclub</b></figcaption></figure>
+		<figure><img src="bilder/dojo.jpg" alt="Dojo" loading="lazy"><figcaption><b>Dojo</b></figcaption></figure>
+		<figure><img src="bilder/diner.jpg" alt="Diner" loading="lazy"><figcaption><b>Diner</b></figcaption></figure>
+		<figure><img src="bilder/pizzeria.jpg" alt="Pizzeria" loading="lazy"><figcaption><b>Ristorante</b></figcaption></figure>
+		<figure><img src="bilder/plattenladen.jpg" alt="Plattenladen" loading="lazy"><figcaption><b>Plattenladen</b></figcaption></figure>
+	</div>
+</article>
+
+<article id="casino">
+	<h1>Casino</h1>
+	<aside class="brief"><img src="bilder/casino.jpg" alt="Casino mit Spielautomaten"><dl>
+		<dt>Ort</dt><dd>Park Hotel</dd><dt>Einsatz</dt><dd>50, 100 oder 250 $</dd><dt>Bezahlung</dt><dd>Nur Bargeld</dd></dl></aside>
+	<p class="lead">Im Park Hotel stehen 13 einarmige Banditen.</p>
+	<ol>
+		<li>Mit <kbd>E</kbd> auf eine der drei Tasten den Einsatz wählen.</li>
+		<li>Mit <kbd>E</kbd> am Hebel ziehen. Das geht auch im Sitzen.</li>
+		<li>Der Gewinnplan steht auf dem Automaten.</li>
+	</ol>
+	<p>Dreimal die 7 ist der Jackpot. Dazu gibt es eine <a href="#kisten">Kiste</a>.</p>
+	<figure><img src="bilder/automat.jpg" alt="Einarmiger Bandit aus der Nähe" loading="lazy"></figure>
+</article>
+
+<article id="bahn">
+	<h1>Linie K</h1>
+	<aside class="brief"><img src="bilder/bahn.jpg" alt="Hochbahn der Linie K"><dl>
+		<dt>Halte</dt><dd>Midtown, Central Square, Hillside, Sleeping Hollow</dd><dt>Züge</dt><dd>Zwei</dd></dl></aside>
+	<p class="lead">Die Bahn fährt im Ring durch vier Viertel. Eine Fahrkarte brauchst du nicht.</p>
+	<p>Warte am Bahnsteig, bis die Türen aufgehen, und steig ein. Vor der Abfahrt ertönt ein Gong.</p>
+</article>
+
+<article id="bruecke">
+	<h1>Union Bridge</h1>
+	<aside class="brief"><img src="bilder/bruecke_pult.jpg" alt="Steuerpult der Union Bridge"><dl>
+		<dt>Steuerung</dt><dd>Staatsjobs im Dienst am Pult, Bürgermeister am Tablet</dd></dl></aside>
+	<p class="lead">Die Klappbrücke verbindet die beiden Ufer. Ist sie oben, musst du einen anderen Weg nehmen.</p>
+	<figure><img src="bilder/bruecke.jpg" alt="Union Bridge" loading="lazy"></figure>
+</article>
+
+<article id="wetter">
+	<h1>Tageszeit und Wetter</h1>
+	<p class="lead">Ein Tag in Dodo City dauert 48 Minuten. Nacht ist von 20:30 bis 6:30 Uhr.</p>
+	<p>Das Wetter wechselt alle 10 bis 25 Minuten zwischen klar, bewölkt, Nebel, Regen und Gewitter. Wie es gerade ist, zeigt die App Wetter.</p>
+	<div class="zwei">
+		<figure><img src="bilder/stadt_tag.jpg" alt="Dodo City am Tag" loading="lazy"><figcaption>Am Tag</figcaption></figure>
+		<figure><img src="bilder/stadt_nacht.jpg" alt="Dodo City in der Nacht" loading="lazy"><figcaption>In der Nacht</figcaption></figure>
+	</div>
+</article>
+</section>
+
+</main>
+<dialog aria-label="Bild in groß"><img alt=""></dialog>
+<script src="wiki.js"></script>
+</body>
+</html>
