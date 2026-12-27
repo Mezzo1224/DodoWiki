@@ -601,7 +601,7 @@
 	<ul>
 		<li>Such dir einen Raum mit abschließbarer Tür. Lampen und Generator verraten dich sonst schnell.</li>
 		<li>Verlässt du den Server, sind deine Geräte weg. Ernte vorher ab und nimm die Ware mit.</li>
-		<li>Je mehr Polizisten im Dienst sind, desto mehr bringt dir jeder Verkauf.</li>
+		<li>Je mehr Polizisten im Dienst sind, desto mehr bringt dir jeder Verkauf. Das ist der <a href="#risikobonus">Risikobonus</a>.</li>
 	</ul>
 </article>
 
@@ -616,7 +616,7 @@
 		<li><b>Handschellen knacken:</b> Damit befreist du andere.</li>
 	</ul>
 	<div class="teile"><div><img src="bilder/teile/lockpick.png" alt=""><b>Dietrich</b>Vom Schwarzmarkt, kann abbrechen</div></div>
-	<p>Erwischte Einbrecher landen auf der <a href="#fahndung">Fahndungsliste</a>.</p>
+	<p>Auf gestohlenes Bargeld bekommst du den <a href="#risikobonus">Risikobonus</a>. Erwischte Einbrecher landen auf der <a href="#fahndung">Fahndungsliste</a>.</p>
 </article>
 
 <article id="raeuber">
@@ -630,7 +630,7 @@
 		<li>Eine Minute lang die Stellung halten.</li>
 		<li>Das Geld liegt danach im Ring. Mit <kbd>E</kbd> nimmst du es.</li>
 	</ol>
-	<p>Nach einem Überfall ist die Kasse 20 Minuten lang leer. Räuber können außerdem Schlösser knacken wie ein <a href="#dieb">Dieb</a>.</p>
+	<p>Je mehr Polizisten im Dienst sind, desto mehr Geld liegt im Ring, siehe <a href="#risikobonus">Risikobonus</a>. Nach einem Überfall ist die Kasse 20 Minuten lang leer. Räuber können außerdem Schlösser knacken wie ein <a href="#dieb">Dieb</a>.</p>
 </article>
 
 <article id="diensttablet">
@@ -1010,7 +1010,7 @@
 <article id="schwarzmarkt">
 	<h1>Schwarzmarkt</h1>
 	<p class="lead">Dietriche und Hanfsamen gibt es nur hier. Wo er liegt, verrät dir keine Karte.</p>
-	<p>Frag dich durch, irgendwer in der Stadt weiß es. Bezahlt wird bar. Dealer werden hier ihre Gläser los, bessere Qualität bringt mehr. Mehr als 40 Gläser am Tag nimmt dir der Händler nicht ab.</p>
+	<p>Frag dich durch, irgendwer in der Stadt weiß es. Bezahlt wird bar. Dealer werden hier ihre Gläser los, bessere Qualität bringt mehr. Mehr als 40 Gläser am Tag nimmt dir der Händler nicht ab. Auf den Preis kommt der <a href="#risikobonus">Risikobonus</a>.</p>
 	<div class="teile">
 		<div><img src="bilder/teile/lockpick.png" alt=""><b>Dietrich</b>Für Schlösser und Handschellen</div>
 		<div><img src="bilder/teile/jar.png" alt=""><b>Glas Gras</b>Kauft der Händler an</div>
@@ -1025,8 +1025,32 @@
 		<li>Innerhalb von 15 Minuten die verlangten Blöcke zum genannten Treffpunkt bringen.</li>
 		<li>In der Abwurfzone <kbd>E</kbd> drücken. Du bekommst Bargeld nach Qualität.</li>
 	</ol>
-	<p>Wer zu spät kommt, bekommt weniger. Du kannst immer nur einen Auftrag gleichzeitig haben.</p>
+	<p>Wer zu spät kommt, bekommt weniger. Auf die Auszahlung kommt der <a href="#risikobonus">Risikobonus</a>. Du kannst immer nur einen Auftrag gleichzeitig haben.</p>
 	<figure><img src="bilder/container.jpg" alt="Gestapelte Container am Hafen" loading="lazy"></figure>
+</article>
+
+<article id="risikobonus">
+	<h1>Risikobonus</h1>
+	<p class="lead">Je mehr Polizisten im Dienst sind, desto mehr bringt dir ein Verbrechen. Ist keiner im Dienst, gibt es den normalen Betrag.</p>
+	<h2>Wofür es ihn gibt</h2>
+	<div class="tab"><table>
+		<tr><th>Verbrechen</th><th>Job</th><th>Der Bonus zählt</th></tr>
+		<tr><td><a href="#export">Export</a></td><td><a href="#dealer">Dealer</a></td><td>Beim Abliefern der Blöcke</td></tr>
+		<tr><td>Verkauf am <a href="#schwarzmarkt">Schwarzmarkt</a></td><td><a href="#dealer">Dealer</a></td><td>Beim Verkauf</td></tr>
+		<tr><td>Ladenüberfall</td><td><a href="#raeuber">Räuber</a></td><td>Sobald das Geld im Ring liegt</td></tr>
+		<tr><td>Taschendiebstahl</td><td><a href="#dieb">Dieb</a></td><td>Beim Griff ins Bargeld</td></tr>
+	</table></div>
+	<h2>So liest du die Anzeige</h2>
+	<p>Als Dealer, Dieb oder Räuber siehst du neben deinem Namen eine kleine Maske mit dem aktuellen Bonus. Ist sie grau, ist keine Polizei im Dienst. Mit jedem Polizisten steigt der Wert, und die Maske wechselt über Blau und Orange bis Rot. Ändert sich etwas, leuchtet sie kurz auf.</p>
+	<h2>Gut zu wissen</h2>
+	<ul>
+		<li>Es zählt der Moment der Auszahlung. Geht ein Polizist vorher aus dem Dienst, sinkt auch dein Bonus.</li>
+		<li>Polizisten außer Dienst zählen nicht. Der Rang spielt keine Rolle.</li>
+		<li>Die Preise am Schwarzmarkt und im Exportauftrag stehen ohne Bonus da, er kommt obendrauf.</li>
+		<li>Beim Taschendiebstahl verliert dein Opfer dadurch nicht mehr Geld. Für gestohlene Gegenstände gibt es keinen Bonus.</li>
+		<li>Der <a href="#gelddrucker">Gelddrucker</a> bekommt keinen Risikobonus.</li>
+	</ul>
+	<p class="merke">Mehr Polizei heißt auch mehr Streifen. Der Bonus lohnt sich nur, wenn du nicht erwischt wirst.</p>
 </article>
 
 <article id="waffen">
