@@ -198,7 +198,7 @@
 		<tr><td>Tutorial</td><td>Alle Aufgaben und ihr Stand</td></tr>
 		<tr><td>Berufe</td><td>Jobs annehmen und kündigen, Staatsjobs mit ihrer Leitung</td></tr>
 		<tr><td>Stadt</td><td>Geltende Gesetze und die Wahl zum Bürgermeister</td></tr>
-		<tr><td>Shop</td><td><a href="#esc-shop">Geräte und Werkzeug</a> für Mine, Anbau und Zuhause</td></tr>
+		<tr><td>Shop</td><td><a href="#esc-shop">Geräte und Werkzeug</a> für Mine, Anbau und Zuhause, dazu die <a href="#auktion">Auktionen</a></td></tr>
 		<tr><td>Belohnungen</td><td><a href="#battle-pass">Battle Pass</a>, <a href="#tagesbonus">Tagesbonus</a> und <a href="#kisten">Kisten</a></td></tr>
 		<tr><td>Premium</td><td>Vorteile und Restlaufzeit</td></tr>
 		<tr><td>Wiki</td><td>Diese Seite, direkt im Spiel</td></tr>
@@ -296,6 +296,30 @@
 		<li>Ausziehen geht überall über <kbd>X</kbd> → Kleidung.</li>
 		<li>Im Dienst trägst du von selbst die Kleidung deines Jobs. Danach hast du deine eigene wieder an.</li>
 	</ul>
+	<h2>Uhren und Schmuck</h2>
+	<figure><img src="bilder/schmuck.jpg" alt="Figur mit goldener Panzerkette und Pilotenbrille im Kleidungsgeschäft" loading="lazy"></figure>
+	<p>Beide Modegeschäfte führen Uhren, Ketten, Ringe, Ohrringe und Armbänder. Pro Handgelenk passt ein Stück. Bezahlt wird bar, sonst vom Konto.</p>
+	<div class="zwei">
+	<div class="tab"><table>
+		<tr><th>Uhren</th><th class="zahl">Preis</th></tr>
+		<tr><td>Armbanduhr</td><td class="zahl">250 $</td></tr>
+		<tr><td>Smartwatch</td><td class="zahl">900 $</td></tr>
+		<tr><td>Highroller Silber</td><td class="zahl">18.000 $</td></tr>
+		<tr><td>Highroller Roségold</td><td class="zahl">24.000 $</td></tr>
+		<tr><td>Highroller Gold</td><td class="zahl">28.000 $</td></tr>
+		<tr><td>Diamantuhr</td><td class="zahl">120.000 $</td></tr>
+	</table></div>
+	<div class="tab"><table>
+		<tr><th>Schmuck, zum Beispiel</th><th class="zahl">Preis</th></tr>
+		<tr><td>Halskette</td><td class="zahl">180 $</td></tr>
+		<tr><td>Goldring</td><td class="zahl">1.500 $</td></tr>
+		<tr><td>Perlenkette</td><td class="zahl">2.800 $</td></tr>
+		<tr><td>Panzerkette Gold</td><td class="zahl">12.000 $</td></tr>
+		<tr><td>Diamantring</td><td class="zahl">35.000 $</td></tr>
+		<tr><td>Dollarkette</td><td class="zahl">45.000 $</td></tr>
+	</table></div>
+	</div>
+	<h2>Friseur</h2>
 	<figure><img src="bilder/friseur.jpg" alt="Auswahl der Frisuren beim Friseur" loading="lazy"></figure>
 </article>
 
@@ -405,6 +429,7 @@
 		<tr><td>Bremsen</td><td class="zahl">3</td></tr>
 		<tr><td>Fahrwerk</td><td class="zahl">3</td></tr>
 		<tr><td>Reifen (braucht ein Ersatzrad pro Stufe)</td><td class="zahl">2</td></tr>
+		<tr><td>Panzerung</td><td class="zahl">3</td></tr>
 	</table></div>
 	<figure><img src="bilder/hebebuehne.jpg" alt="Werkstatt mit Hebebühnen" loading="lazy"><figcaption>Die Werkstatt in Hillside</figcaption></figure>
 </article>
@@ -721,7 +746,7 @@
 
 <article id="laeden">
 	<h1>Läden in der Stadt</h1>
-	<p class="lead">In den Ring oder an die Theke stellen, <kbd>E</kbd> drücken, auswählen. In den Läden zahlst du bar.</p>
+	<p class="lead">In den Ring oder an die Theke stellen, <kbd>E</kbd> drücken, auswählen. Bezahlt wird bar, nur in den Kleidungsgeschäften geht es auch vom Konto.</p>
 	<figure><img src="bilder/laden.jpg" alt="Einkauf im Lebensmittelmarkt" loading="lazy"><figcaption>Im Lebensmittelmarkt: Oben stellst du die Menge ein</figcaption></figure>
 	<div class="tab"><table>
 		<tr><th>Laden</th><th>Sortiment</th></tr>
@@ -730,10 +755,47 @@
 		<tr><td>Getränkeladen</td><td>Getränke</td></tr>
 		<tr><td>Tankstellen Ost und West</td><td>Snacks rund um die Uhr</td></tr>
 		<tr><td>Großhandel</td><td>Zutaten für Köche, Umhängetasche, Rucksack, Taschenlampe, Lagerkiste</td></tr>
-		<tr><td>Waffenladen</td><td><a href="#waffen">Waffen und Munition</a>, nur mit Waffenschein</td></tr>
+		<tr><td>Waffenladen</td><td><a href="#waffen">Waffen, Munition</a> und <a href="#schutzwesten">Schutzwesten</a>, nur mit Waffenschein</td></tr>
 		<tr><td>Metropolis, Urban Outfits</td><td><a href="#kleidung">Kleidung</a></td></tr>
 		<tr><td>Metallhandel</td><td>Kauft Barren an</td></tr>
 	</table></div>
+</article>
+
+<article id="auktion">
+	<h1>Auktionen</h1>
+	<p class="lead">Unter <kbd>Esc</kbd> → Shop → Auktion bietest du auf Autos und seltene Stücke, die es sonst oft nur in Kisten oder im Battle Pass gibt.</p>
+	<figure><img src="bilder/auktion.jpg" alt="Auktion eines Dorsche 912 Aero im Menü" loading="lazy"><figcaption>Oben die Restzeit, rechts das Gebot, unten die anderen Artikel</figcaption></figure>
+	<h2>So bietest du</h2>
+	<ul>
+		<li>Nimm einen der drei Beträge oder tippe deinen eigenen ein.</li>
+		<li>Dein Gebot wird sofort abgebucht. Bietet jemand mehr, bekommst du dein Geld direkt zurück.</li>
+		<li>Solange du vorne liegst, kannst du nicht noch einmal bieten.</li>
+		<li>Kommt in der letzten Stunde ein Gebot, läuft die Auktion von da an wieder eine volle Stunde. Zuschlagen in letzter Sekunde klappt also nicht.</li>
+	</ul>
+	<h2>Gewonnen</h2>
+	<ul>
+		<li>Ein Auto steht danach in deiner <a href="#garage">Garage</a>. Du brauchst dafür einen freien Platz.</li>
+		<li>Kleidung und Messer-Skins sind dauerhaft freigeschaltet. Was du schon hast, kannst du nicht ersteigern.</li>
+		<li>Du musst am Ende nicht online sein. Gewinne und Rückzahlungen warten auf dich.</li>
+	</ul>
+</article>
+
+<article id="luckyme">
+	<h1>LuckyMe, die Lotterie</h1>
+	<p class="lead">Vier Zahlen aus zwanzig, Ziehung jeden Sonntag um 20 Uhr. Die App LuckyMe lädst du im App Store auf dem <a href="#handy">Handy</a>.</p>
+	<div class="handys"><figure><img src="bilder/handy_luckyme.jpg" alt="App LuckyMe mit Jackpot und vier gewählten Zahlen" loading="lazy"><figcaption>Vier Zahlen antippen, Los kaufen</figcaption></figure></div>
+	<div class="tab"><table>
+		<tr><th>Richtige</th><th class="zahl">Gewinn</th></tr>
+		<tr><td>2</td><td class="zahl">2.500 $</td></tr>
+		<tr><td>3</td><td class="zahl">25.000 $</td></tr>
+		<tr><td>4</td><td class="zahl">Jackpot</td></tr>
+	</table></div>
+	<ul>
+		<li>Ein Los kostet 2.500 $. Pro Ziehung darfst du zehn Lose haben, jedes mit anderen Zahlen.</li>
+		<li>Der Jackpot beginnt bei 100.000 $ und wächst mit jedem verkauften Los, bis höchstens 5.000.000 $.</li>
+		<li>Hat niemand vier Richtige, bleibt er für die nächste Woche stehen. Bei mehreren Gewinnern wird er geteilt.</li>
+		<li>Gewinne holst du in der App ab, auch wenn du bei der Ziehung nicht da warst.</li>
+	</ul>
 </article>
 
 <article id="gelddrucker">
@@ -770,7 +832,7 @@
 	<h1>Autos kaufen</h1>
 	<p class="lead">Bei Central Motors und Gebrauchtwagen Hollow drehst du jedes Modell in 3D und wählst den Lack. Fünf Autos darfst du besitzen.</p>
 	<figure><img src="bilder/autohaus.jpg" alt="Central Motors mit Autos auf Drehtellern" loading="lazy"><figcaption>Central Motors im Central District</figcaption></figure>
-	<figure><img src="bilder/showroom.jpg" alt="Auswahl im Autohaus mit einem Diat 500" loading="lazy"><figcaption>So suchst du aus: links die Modelle, unten der Lack</figcaption></figure>
+	<figure><img src="bilder/showroom.jpg" alt="Auswahl im Autohaus mit einem Diat 500" loading="lazy"><figcaption>So suchst du aus: links die Modelle, rechts unten der Lack</figcaption></figure>
 	<h2>Kleinwagen und Kompakte</h2>
 	<div class="wagen">
 		<figure><img src="bilder/auto_diat.jpg" alt="Diat 500" loading="lazy"><figcaption><b>Diat 500</b><i>16.900 $</i><br>35 l Tank, 5 Plätze im Kofferraum</figcaption></figure>
@@ -813,6 +875,7 @@
 	<ul>
 		<li>Dampf aus der Haube heißt: bald in die Werkstatt. Rauch heißt: sofort.</li>
 		<li>Reifen können platzen. Der <a href="#mechaniker">Mechaniker</a> hilft.</li>
+		<li>Bei Totalschaden ersetzt die <a href="#garage">Versicherung</a> das Auto in der Garage.</li>
 		<li>Liegt das Auto auf dem Dach, stellst du es über <kbd>X</kbd> → Fahrzeug → Aufrichten wieder auf die Räder.</li>
 		<li>Im Fluss schwimmt ein Auto kurz und geht dann unter. Du tauchst von selbst auf, der Wagen landet mit Motorschaden in der Garage.</li>
 	</ul>
@@ -831,8 +894,54 @@
 	<h2>Schlüssel</h2>
 	<div class="handys"><figure><img src="bilder/handy_schluessel.jpg" alt="App Schlüssel mit einem Auto" loading="lazy"><figcaption>App Schlüssel</figcaption></figure></div>
 	<p>Autoschlüssel gibt es nur digital in der App Schlüssel. Dort schließt du ab und auf und teilst den Schlüssel mit Leuten in deiner Nähe.</p>
-	<h2>Peilsender</h2>
-	<p>Für 80.000 $ baut die Garage einen GPS-Peilsender ein. Danach siehst du dein Auto jederzeit auf der Karte.</p>
+	<h2 id="versicherung">Versicherung</h2>
+	<figure><img src="bilder/versicherung.jpg" alt="Garagenmenü mit einem Totalschaden und dem Knopf Versicherung" loading="lazy"><figcaption>Bei Totalschaden erscheint der Knopf Versicherung</figcaption></figure>
+	<p>Ist dein Auto ein Totalschaden, ersetzt es die Versicherung. Danach steht es wie neu in der Garage.</p>
+	<div class="tab"><table>
+		<tr><th>Beispiel</th><th class="zahl">Preis</th></tr>
+		<tr><td>Diat 500</td><td class="zahl">507 $</td></tr>
+		<tr><td>Dercedes E-Klasse</td><td class="zahl">1.257 $</td></tr>
+		<tr><td>DMW</td><td class="zahl">4.956 $</td></tr>
+		<tr><td>Derrari 489</td><td class="zahl">7.497 $</td></tr>
+	</table></div>
+	<ul>
+		<li>Lack, Tuning und Schlüssel bleiben erhalten.</li>
+		<li>Was im Kofferraum lag, ist verloren. Das Menü warnt dich vorher.</li>
+		<li>Fährt das Auto noch, hilft der <a href="#mechaniker">Mechaniker</a>.</li>
+	</ul>
+	<h2>Tuning</h2>
+	<p>Motor, Lack, Hupe, Peilsender und mehr baut die Garage ein: <a href="#tuning">Tuning in der Garage</a>.</p>
+</article>
+
+<article id="tuning">
+	<h1>Tuning in der Garage</h1>
+	<p class="lead">Auto in der Garage auswählen und auf Tuning drücken. Bezahlt wird vom Konto, sonst bar.</p>
+	<figure><img src="bilder/tuning.jpg" alt="Leistungsteile für einen Derrari im Garagenmenü" loading="lazy"><figcaption>Die Balken zeigen, welche Stufen schon eingebaut sind</figcaption></figure>
+	<h2>Leistung</h2>
+	<div class="tab"><table>
+		<tr><th>Teil</th><th class="zahl">Stufe 1</th><th class="zahl">Stufe 2</th><th class="zahl">Stufe 3</th></tr>
+		<tr><td>Motor</td><td class="zahl">45.000 $</td><td class="zahl">90.000 $</td><td class="zahl">180.000 $</td></tr>
+		<tr><td>Bremsen</td><td class="zahl">25.000 $</td><td class="zahl">50.000 $</td><td class="zahl">100.000 $</td></tr>
+		<tr><td>Fahrwerk</td><td class="zahl">20.000 $</td><td class="zahl">40.000 $</td><td class="zahl">80.000 $</td></tr>
+		<tr><td>Reifen</td><td class="zahl">20.000 $</td><td class="zahl">40.000 $</td><td class="zahl"></td></tr>
+		<tr><td>Panzerung</td><td class="zahl">75.000 $</td><td class="zahl">150.000 $</td><td class="zahl">300.000 $</td></tr>
+	</table></div>
+	<p>Die Stufen baust du der Reihe nach ein. Panzerung schützt bei Schüssen und bei Unfällen. Beim <a href="#mechaniker">Mechaniker</a> kosten dieselben Teile weniger.</p>
+	<h2>Aussehen und Extras</h2>
+	<figure><img src="bilder/tuning_lack.jpg" alt="Derrari in Türkis mit goldenen Felgen als Vorschau" loading="lazy"><figcaption>Lack und Felgen siehst du am Auto, bevor du bezahlst</figcaption></figure>
+	<div class="tab"><table>
+		<tr><th>Extra</th><th>Auswahl</th><th class="zahl">Preis</th></tr>
+		<tr><td>Lack</td><td>14 Farben und die Farben des Modells, mit <a href="#premium">Premium</a> noch zehn besondere</td><td class="zahl">15.000 $</td></tr>
+		<tr><td>Felgen</td><td>9 Farben</td><td class="zahl">25.000 $</td></tr>
+		<tr><td>Hupe</td><td>Sportwagen, Limousine, Quad, Löschzug, Lokomotive</td><td class="zahl">30.000 $</td></tr>
+		<tr><td>Unterbodenlicht</td><td>9 Farben</td><td class="zahl">60.000 $</td></tr>
+		<tr><td>GPS-Peilsender</td><td>Zeigt dir dein Auto jederzeit auf der Karte</td><td class="zahl">80.000 $</td></tr>
+		<tr><td>Wunschkennzeichen</td><td>2 bis 9 Zeichen, jedes nur einmal in der Stadt</td><td class="zahl">100.000 $</td></tr>
+	</table></div>
+	<ul>
+		<li>Normale Felgen und Hupe bekommst du kostenlos zurück, auch das Unterbodenlicht baut die Garage gratis wieder aus.</li>
+		<li>Für Hubschrauber gibt es Panzerung und Peilsender.</li>
+	</ul>
 </article>
 
 <article id="hubschrauber">
@@ -892,11 +1001,24 @@
 		<tr><td>Kamera, Galerie</td><td>Fotos aufnehmen und verschicken</td></tr>
 		<tr><td>Werbung</td><td>Anzeige für alle: 1.000 $ mit Text, 2.500 $ mit Bild</td></tr>
 		<tr><td>DodoSpy</td><td><a href="#kameras">Bilder deiner Überwachungskameras</a></td></tr>
+		<tr><td>LuckyMe</td><td><a href="#luckyme">Lotterie mit Jackpot</a></td></tr>
 		<tr><td>Gang</td><td><a href="#gang-gruenden">Mitglieder, Kasse, Diplomatie</a></td></tr>
 		<tr><td>Kalender, Notizen, Rechner, Wetter</td><td>Die üblichen Helfer</td></tr>
 	</table></div>
 	<h2>Einstellungen</h2>
 	<p>Dort legst du Profilbild und Größe des Handys fest, schaltest es lautlos oder in den Flugmodus und unterdrückst deine Nummer.</p>
+	<h2>Handyhüllen</h2>
+	<figure><img src="bilder/huellen.jpg" alt="Das Handy ohne Hülle und mit allen elf Hüllen" loading="lazy"><figcaption>Oben links ohne Hülle, daneben alle elf Hüllen</figcaption></figure>
+	<p>Hüllen kaufst du in den Einstellungen des Handys. Sie gehören dir für immer, du wechselst sie jederzeit, und alle sehen sie in deiner Hand.</p>
+	<div class="tab"><table>
+		<tr><th>Hülle</th><th class="zahl">Preis</th></tr>
+		<tr><td>Schwarz, Koralle, Himmelblau</td><td class="zahl">je 100 $</td></tr>
+		<tr><td>Carbon</td><td class="zahl">900 $</td></tr>
+		<tr><td>Große Welle, Sternennacht, Mandelblüte, Erdbeerdieb</td><td class="zahl">je 1.500 $</td></tr>
+		<tr><td>Der Kuss</td><td class="zahl">2.500 $</td></tr>
+		<tr><td>24 Karat</td><td class="zahl">25.000 $</td></tr>
+		<tr><td>Diamant</td><td class="zahl">75.000 $</td></tr>
+	</table></div>
 </article>
 
 <article id="notruf">
@@ -1074,6 +1196,25 @@
 	</ul>
 	<figure><img src="bilder/sturmgewehr.jpg" alt="M4A1 in der Hand" loading="lazy"></figure>
 	<p>Ein Messer verkauft der Waffenladen auch. Dienstwaffe, Taser und Schlagstock hat nur die Polizei.</p>
+</article>
+
+<article id="schutzwesten">
+	<h1>Schutzwesten</h1>
+	<p class="lead">Eine Weste schwächt Treffer auf Brust, Rücken und Bauch ab. Unverwundbar macht sie dich nicht.</p>
+	<figure><img src="bilder/westen.jpg" alt="Links die Schutzweste, rechts die Dienstweste der Polizei" loading="lazy"><figcaption>Links die Schutzweste, rechts die Dienstweste</figcaption></figure>
+	<div class="tab"><table>
+		<tr><th>Weste</th><th>Woher</th><th class="zahl">Preis</th></tr>
+		<tr><td>Schutzweste</td><td>Waffenladen, nur mit Waffenschein</td><td class="zahl">4.000 $</td></tr>
+		<tr><td>Dienstweste</td><td>Waffenkammer der Polizei</td><td class="zahl"></td></tr>
+	</table></div>
+	<h2>Tragen</h2>
+	<ul>
+		<li>Im Inventar benutzen, kurz stillhalten, fertig. Sie hat einen eigenen Platz neben der Tasche.</li>
+		<li>Jeder abgefangene Schuss nutzt sie ab. Wie viel sie noch aushält, steht im Inventar. Ist sie verbraucht, ist sie weg.</li>
+		<li>Ausziehen und wieder anziehen ändert nichts an ihrem Zustand.</li>
+	</ul>
+	<h2>Wogegen sie nicht hilft</h2>
+	<p>Kopf, Arme und Beine bleiben ungeschützt. Gegen Messer, Taser, Explosionen und Unfälle bringt sie nichts.</p>
 </article>
 </section>
 
