@@ -121,13 +121,18 @@ td:first-child { font-weight: 500; }
 .knopf:hover { background: #ffffff33; }
 .knopf.gold { background: var(--gold); color: #1b1608; }
 .knopf.gold:hover { background: #ffdb78; }
-#kategorien { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
-#kategorien section { background: var(--flaeche); border-radius: var(--rund); overflow: hidden; }
-#kategorien img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; }
-#kategorien h2 { margin: 16px 20px 6px; font-size: 20px; }
-#kategorien p { margin: 0 20px 20px; font-size: 15px; line-height: 1.9; }
-#kategorien p a { color: var(--leise); text-decoration: none; margin-right: 14px; display: inline-block; }
-#kategorien p a:hover { color: var(--gold); text-decoration: underline; }
+#kategorien { display: grid; gap: 20px; }
+#kategorien section { display: grid; grid-template: "bild titel" auto "bild knoepfe" 1fr / 290px 1fr; column-gap: 22px; padding: 16px; background: var(--flaeche); border-radius: 14px; }
+#kategorien img { grid-area: bild; align-self: start; width: 100%; border-radius: 9px; }
+#kategorien h2 { grid-area: titel; display: flex; align-items: center; gap: 11px; margin: 0 0 12px; font-size: 21px; line-height: 1.25; }
+#kategorien h2 svg { flex: none; width: 27px; height: 27px; fill: none; stroke: var(--gold); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+#kategorien nav { grid-area: knoepfe; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 10px; align-content: start; }
+#kategorien nav a { display: flex; align-items: center; gap: 11px; min-height: 52px; padding: 8px 8px 8px 13px; background: var(--flaeche2); border: 1px solid var(--linie); border-radius: 9px; color: var(--text); font-size: 15px; font-weight: 500; line-height: 1.3; text-decoration: none; }
+#kategorien nav span { flex: 1; min-width: 0; overflow-wrap: break-word; }
+.symbol { flex: none; width: 23px; height: 23px; fill: var(--gold); }
+#kategorien .symbol:last-child { width: 20px; height: 20px; fill: var(--leise); }
+#kategorien nav a:hover, #kategorien nav a:focus-visible { background: var(--gold); border-color: var(--gold); color: #1b1608; }
+#kategorien nav a:hover .symbol, #kategorien nav a:focus-visible .symbol { fill: #1b1608; }
 
 /* Suche */
 #treffer a { display: block; padding: 14px 18px; margin: 0 0 10px; background: var(--flaeche); border-radius: var(--rund); color: var(--text); text-decoration: none; }
@@ -138,7 +143,8 @@ td:first-child { font-weight: 500; }
 mark { background: none; color: var(--gold); font-weight: 600; }
 
 .weiter { clear: both; display: flex; justify-content: space-between; gap: 16px; margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--linie); }
-.weiter a { text-decoration: none; font-weight: 600; }
+.weiter a { padding: 11px 18px; background: var(--flaeche); border: 1px solid var(--linie); border-radius: 9px; text-decoration: none; font-weight: 600; }
+.weiter a:hover { background: var(--flaeche2); border-color: var(--gold); }
 .weiter small { display: block; color: var(--leise); font-weight: 400; font-size: 14px; }
 .weiter a:last-child { text-align: right; margin-left: auto; }
 
@@ -168,6 +174,8 @@ dialog img { max-width: 94vw; max-height: 92vh; border-radius: var(--rund); curs
 	th, td { padding: 8px 9px; }
 	.zahl { white-space: normal; }
 	.tasten td:first-child { width: auto; white-space: normal; }
-	#kategorien { grid-template-columns: 1fr; }
+	#kategorien section { grid-template: "bild titel" auto "knoepfe knoepfe" auto / 124px 1fr; gap: 12px 14px; padding: 12px; }
+	#kategorien h2 { margin: 0; font-size: 19px; }
+	#kategorien nav { grid-template-columns: repeat(auto-fill, minmax(min(100%, 185px), 1fr)); gap: 8px; }
 }
 @media (prefers-reduced-motion: no-preference) { a, button { transition: background-color .12s, color .12s; } }

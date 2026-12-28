@@ -15,6 +15,9 @@
 		belohnungen: '<path d="M7.5 4h9v5a4.5 4.5 0 0 1-9 0zM7.5 5.5h-3c0 3 1 4.5 3.3 4.8M16.5 5.5h3c0 3-1 4.5-3.3 4.8M12 13.5V17M8.5 20h7M10 17h4"/>',
 		stadt: '<path d="M12 21c4.5-4.7 6.5-8 6.5-11a6.5 6.5 0 0 0-13 0c0 3 2 6.3 6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
 	};
+	const symbol = id => `<svg class="symbol" viewBox="0 -960 960 960" aria-hidden="true"><path d="${symbole[id] ?? symbole.sonst}"/></svg>`;
+	// Trennstellen für lange Wörter auf schmalen Knöpfen
+	const trenne = t => t.replace(/(Überwachungs|Bekannt|Ermittlungs)(?=kameras|schaften|druck)/g, '$1&shy;');
 	const kats = $$('.kat').map(e => ({ id: e.id.slice(2), titel: e.dataset.titel, bild: e.dataset.bild, artikel: $$('article', e) }));
 	const alle = kats.flatMap(k => k.artikel.map(e => ({ e, k, id: e.id, titel: $('h1', e).textContent })));
 	const leiste = $('#leiste'), menue = $('#menue'), feld = $('#suche input'), treffer = $('#treffer'), start = $('#start');
@@ -23,7 +26,7 @@
 	for (const k of kats) {
 		const eigene = alle.filter(a => a.k === k), links = eigene.map(a => `<a href="#${a.id}">${a.titel}</a>`);
 		menue.insertAdjacentHTML('beforeend', `<button type="button" aria-expanded="false" data-k="${k.id}"><svg viewBox="0 0 24 24" aria-hidden="true">${zeichen[k.id] ?? ''}</svg>${k.titel}</button><ul hidden>${links.map(l => `<li>${l}</li>`).join('')}</ul>`);
-		$('#kategorien').insertAdjacentHTML('beforeend', `<section><img src="bilder/${k.bild}.jpg" alt="" loading="lazy"><h2>${k.titel}</h2><p>${links.join(' ')}</p></section>`);
+		$('#kategorien').insertAdjacentHTML('beforeend', `<section><img src="bilder/${k.bild}.jpg" alt="" loading="lazy"><h2><svg viewBox="0 0 24 24" aria-hidden="true">${zeichen[k.id] ?? ''}</svg>${k.titel}</h2><nav aria-label="${k.titel}">${eigene.map(a => `<a href="#${a.id}">${symbol(a.id)}<span>${trenne(a.titel)}</span>${symbol('pfeil')}</a>`).join('')}</nav></section>`);
 		eigene.forEach((a, i) => {
 			a.e.insertAdjacentHTML('afterbegin', `<p class="pfad"><a href="#">Wiki</a> / ${k.titel}</p>`);
 			const v = eigene[i - 1], n = eigene[i + 1];
