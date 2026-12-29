@@ -140,6 +140,7 @@
 		<tr><td><kbd>Shift</kbd></td><td>Tempomat</td></tr>
 		<tr><td>Maustaste 4 / 5</td><td>Blinker links und rechts</td></tr>
 		<tr><td><kbd>J</kbd></td><td>Kamera wechseln</td></tr>
+		<tr><td><kbd>L</kbd></td><td>Dein nächstes Tor öffnen oder schließen</td></tr>
 		<tr><td>Rechtsklick</td><td>Blick nach hinten (halten)</td></tr>
 		<tr><td><kbd>G</kbd></td><td>Einsatzfahrzeug: Blaulicht, Sirene, aus</td></tr>
 	</table></div>
@@ -997,7 +998,8 @@
 		<tr><td>Dodo Banking</td><td>Kontostand und Überweisungen</td></tr>
 		<tr><td>Rechnungen</td><td>Offene Rechnungen bezahlen</td></tr>
 		<tr><td>Wallet</td><td>Bankkarte, Ausweis und Führerschein</td></tr>
-		<tr><td>Schlüssel</td><td>Autos und Türen, auch zum Teilen</td></tr>
+		<tr><td>Schlüssel</td><td>Autos auf- und abschließen, auch zum Teilen</td></tr>
+		<tr><td>Immobilien</td><td><a href="#immobilien">Deine Wohnung verwalten, Tore öffnen, Freies finden</a></td></tr>
 		<tr><td>Taxi</td><td>Einen Fahrer rufen</td></tr>
 		<tr><td>Kamera, Galerie</td><td>Fotos aufnehmen und verschicken</td></tr>
 		<tr><td>Werbung</td><td>Anzeige für alle: 1.000 $ mit Text, 2.500 $ mit Bild</td></tr>
@@ -1315,7 +1317,6 @@
 		<tr><td>Kühllager</td><td class="zahl">1.800 $</td></tr>
 		<tr><td>Meridian Loft 1 bis 3</td><td class="zahl">je 1.000 $</td></tr>
 		<tr><td>Stadthaus 121 bis 126</td><td class="zahl">je 900 $</td></tr>
-		<tr><td>Red Room</td><td class="zahl">900 $</td></tr>
 		<tr><td>Café am Kai, Pfandhaus, Apotheke</td><td class="zahl">je 500 $</td></tr>
 		<tr><td>Papierladen, Plattenladen, Blumenladen, Vinyl Ost</td><td class="zahl">je 400 $</td></tr>
 		<tr><td>Astor-Wohnungen 1 bis 6, West und Ost</td><td class="zahl">je 300 $</td></tr>
@@ -1325,11 +1326,25 @@
 	</table></div>
 	<p class="merke">Gekauft gehört dir die Wohnung, solange du auf dem Server bist. Verlässt du ihn, wird sie wieder frei.</p>
 	<h2>Mieten</h2>
-	<p><kbd>X</kbd> → Mieten: So bleibt sie eine Woche deine, auch wenn du offline bist. Das kostet das Zwanzigfache des Kaufpreises. In der App Schlüssel verlängerst oder kündigst du die Miete, Geld zurück gibt es dabei nicht.</p>
+	<p><kbd>X</kbd> → Mieten: So bleibt sie eine Woche deine, auch wenn du offline bist. Das kostet das Zwanzigfache des Kaufpreises. Kündigst du früher, gibt es kein Geld zurück.</p>
 	<h2>Schlüssel</h2>
 	<div class="teile"><div><img src="bilder/teile/keys.png" alt=""><b>Schlüsselbund</b>Hat jeder von Anfang an</div></div>
-	<p>Schlüssel in die Hand nehmen und Linksklick: Das Schloss geht auf oder zu. Das ganze Haus auf einmal schließt du in der App Schlüssel ab, und dort teilst du deine Türen auch mit der Gang.</p>
+	<p>Schlüssel in die Hand nehmen und Linksklick: Das Schloss geht auf oder zu. Das klappt nur direkt an der Tür.</p>
 	<p>Vor fremden Türen hilft <kbd>X</kbd> → Anklopfen.</p>
+	<p>Verlängern, verkaufen, kündigen und Schlüssel teilen: Das geht alles in der App <a href="#immobilien">Immobilien</a>.</p>
+</article>
+
+<article id="immobilien">
+	<h1>App Immobilien</h1>
+	<p class="lead">Hier verwaltest du deine Wohnung, deinen Laden oder dein Lager. Die App ist auf jedem Handy. Schneller geht es an deiner Tür mit <kbd>X</kbd> → Verwalten.</p>
+	<ul>
+		<li><b>Verkaufen und kündigen:</b> Beim Verkauf bekommst du den Kaufpreis zurück, bei Miete nichts.</li>
+		<li><b>Verlängern:</b> Hänge eine weitere Woche Miete an.</li>
+		<li><b>Türen:</b> Du siehst, welche offen sind, und gibst ihnen eigene Namen.</li>
+		<li><b>Tore:</b> Öffne und schließe sie per Fernbedienung in der App. Dein nächstes Tor geht auch mit <kbd>L</kbd>, zu Fuß und im Auto.</li>
+		<li><b>Schlüssel:</b> Teile sie mit deiner Gang und mit bis zu fünf Leuten in deiner Nähe. Sie kommen damit auch an dein Lager.</li>
+		<li><b>Frei:</b> Hier stehen alle freien Wohnungen, Läden und Lager mit Preis und Route.</li>
+	</ul>
 </article>
 
 <article id="villa">
@@ -1339,7 +1354,7 @@
 	<p class="lead">Das teuerste Haus der Stadt: zwei Etagen, Keller, Pool, Garage und ein Landeplatz im Garten.</p>
 	<p>Kaufen oder mieten kannst du sie wie jede andere <a href="#wohnungen">Wohnung</a>, danach gehören dir alle Türen und Tore.</p>
 	<ul>
-		<li><b>Tore:</b> Hof und Garage öffnest du am Taster. Fährst du mit dem Schlüssel vor, gehen sie von selbst auf und schließen hinter dir.</li>
+		<li><b>Tore:</b> Hof und Garage öffnest du am Taster, in der App <a href="#immobilien">Immobilien</a> oder mit <kbd>L</kbd>. Fährst du mit dem Schlüssel vor, gehen sie von selbst auf und schließen hinter dir.</li>
 		<li><b>Landeplatz:</b> Am Ring daneben holst du deinen <a href="#hubschrauber">Hubschrauber</a> und stellst ihn wieder ein.</li>
 		<li><b>Lagerraum:</b> Er liegt im Keller und öffnet sich nur mit Schlüssel. Der Inhalt gehört dir: Gibst du das Haus auf, wartet er, bis du es wieder hast.</li>
 	</ul>
