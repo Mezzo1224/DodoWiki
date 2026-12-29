@@ -17,7 +17,7 @@
 	};
 	const symbol = id => `<svg class="symbol" viewBox="0 -960 960 960" aria-hidden="true"><path d="${symbole[id] ?? symbole.sonst}"/></svg>`;
 	// Trennstellen für lange Wörter auf schmalen Knöpfen
-	const trenne = t => t.replace(/(Überwachungs|Bekannt|Ermittlungs)(?=kameras|schaften|druck)/g, '$1&shy;');
+	const trenne = t => t.replace(/(Überwachungs|Bekannt|Ermittlungs|Geld|Dienst)(?=kameras|schaften|druck|automaten|fahrzeuge)/g, '$1&shy;');
 	for (const z of $$('.zahl')) z.innerHTML = z.innerHTML.replace(/ \$/g, '&nbsp;$'); // price and sign stay in one line
 	const kats = $$('.kat').map(e => ({ id: e.id.slice(2), titel: e.dataset.titel, bild: e.dataset.bild, artikel: $$('article', e) }));
 	const alle = kats.flatMap(k => k.artikel.map(e => ({ e, k, id: e.id, titel: $('h1', e).textContent })));

@@ -162,6 +162,7 @@
 		<tr><td>Emotes</td><td>Winken, Hinsetzen, Tanzen und mehr</td></tr>
 		<tr><td>Tür</td><td>Kaufen, anklopfen, auf- und abschließen</td></tr>
 		<tr><td>Fahrzeug</td><td>Einsteigen, Kofferraum, tanken, Licht und Signale, umgekipptes Auto aufrichten</td></tr>
+		<tr><td>Verbrechen</td><td>Taschendiebstahl, Gefesselte mitnehmen oder hinsetzen</td></tr>
 		<tr><td>Job</td><td>Aktionen deines Berufs, zum Beispiel Taxameter, Rechnung, Handschellen oder Wiederbeleben</td></tr>
 	</table></div>
 </article>
@@ -264,7 +265,7 @@
 	</table></div>
 	<p>Ziehst du die Tasche aus, bleibt ihr Inhalt darin. So kannst du sie ablegen oder jemandem geben.</p>
 	<h2>Lagern</h2>
-	<p>Mehr Platz bieten der Kofferraum deines Autos und eine Lagerkiste aus dem <a href="#esc-shop">Shop</a>. Beides lässt sich abschließen.</p>
+	<p>Mehr Platz bieten der Kofferraum deines Autos und eine Lagerkiste aus dem <a href="#esc-shop">Shop</a>. Beides lässt sich abschließen. Noch mehr passt in den Lagerraum der <a href="#villa">Villa</a>.</p>
 </article>
 
 <article id="ausweis">
@@ -947,7 +948,7 @@
 <article id="hubschrauber">
 	<h1>Hubschrauber</h1>
 	<aside class="brief"><img src="bilder/hubschrauber.jpg" alt="Hubschrauber über dem Fluss"><dl>
-		<dt>Verkauf</dt><dd>Heliport Green Harbor</dd><dt>Hangars</dt><dd>Midtown, Green Harbor, Union Pier</dd><dt>Treibstoff</dt><dd>Flugbenzin in Green Harbor</dd></dl></aside>
+		<dt>Verkauf</dt><dd>Heliport Green Harbor</dd><dt>Hangars</dt><dd>Midtown, Green Harbor, Union Pier, <a href="#villa">Villa</a></dd><dt>Treibstoff</dt><dd>Flugbenzin in Green Harbor</dd></dl></aside>
 	<p class="lead">Lässt du alle Tasten los, schwebt er auf der Stelle.</p>
 	<ul>
 		<li>Steigt der Pilot in der Luft aus, landet der Hubschrauber selbst.</li>
@@ -1060,6 +1061,7 @@
 		<tr><th>Tat</th><th class="zahl">Stufen</th></tr>
 		<tr><td>Beim Einbruch Alarm ausgelöst</td><td class="zahl">2</td></tr>
 		<tr><td>Handschellen geknackt</td><td class="zahl">2</td></tr>
+		<tr><td>Jemanden vor der Polizei gefesselt</td><td class="zahl">2</td></tr>
 		<tr><td>Laden überfallen</td><td class="zahl">3</td></tr>
 	</table></div>
 	<ul>
@@ -1090,6 +1092,27 @@
 		<tr><td>Beamtenbeleidigung</td><td class="zahl">500 $</td></tr>
 	</table></div>
 	<p>Die Polizei kann davon abweichen. Bezahlt wird in der App Rechnungen.</p>
+</article>
+
+<article id="fesseln">
+	<h1>Kabelbinder</h1>
+	<aside class="brief"><img src="bilder/fesseln.jpg" alt="Gefesselter Mann auf einem Stuhl in einem Kellerraum"><dl>
+		<dt>Wer darf</dt><dd>Dealer, Diebe, Räuber und Gangmitglieder</dd><dt>Hält</dt><dd>Sechs Minuten</dd><dt>Kaufen</dt><dd><a href="#schwarzmarkt">Schwarzmarkt</a></dd></dl></aside>
+	<p class="lead">Mit Kabelbindern fesselst du jemanden und nimmst ihn mit. In einem Staatsjob geht das nicht.</p>
+	<ol>
+		<li>Kabelbinder in die Hand nehmen, die Person ansehen und Linksklick. Das dauert vier Sekunden und klappt nur, wenn sie bei dir bleibt.</li>
+		<li>Mit <kbd>X</kbd> → Verbrechen → Mitnehmen folgt sie dir.</li>
+		<li>Neben einem freien Stuhl oder einem offenen Auto wählst du dort Hinsetzen. Im Auto kommt sie auf den Rücksitz.</li>
+	</ol>
+	<div class="teile"><div><img src="bilder/teile/cable_ties.png" alt=""><b>Kabelbinder</b>Einer reicht für einmal Fesseln</div></div>
+	<h2>Du bist gefesselt?</h2>
+	<ul>
+		<li>Rennen, Inventar und Handy gehen nicht.</li>
+		<li>Jeder in deiner Nähe kann dich mit <kbd>X</kbd> → Befreien losmachen.</li>
+		<li>Kommt niemand, reißt du dich nach sechs Minuten selbst los.</li>
+		<li>Danach kann dich zehn Minuten lang niemand wieder fesseln.</li>
+	</ul>
+	<p class="merke">Ist beim Fesseln ein Polizist in der Nähe, landest du auf der <a href="#fahndung">Fahndungsliste</a>.</p>
 </article>
 
 <article id="anbau">
@@ -1131,10 +1154,11 @@
 
 <article id="schwarzmarkt">
 	<h1>Schwarzmarkt</h1>
-	<p class="lead">Dietriche und Hanfsamen gibt es nur hier. Wo er liegt, verrät dir keine Karte.</p>
+	<p class="lead">Dietriche, Kabelbinder und Hanfsamen gibt es nur hier. Wo er liegt, verrät dir keine Karte.</p>
 	<p>Frag dich durch, irgendwer in der Stadt weiß es. Bezahlt wird bar. Dealer werden hier ihre Gläser los, bessere Qualität bringt mehr. Mehr als 40 Gläser am Tag nimmt dir der Händler nicht ab. Auf den Preis kommt der <a href="#risikobonus">Risikobonus</a>.</p>
 	<div class="teile">
 		<div><img src="bilder/teile/lockpick.png" alt=""><b>Dietrich</b>Für Schlösser und Handschellen</div>
+		<div><img src="bilder/teile/cable_ties.png" alt=""><b><a href="#fesseln">Kabelbinder</a></b>Zum Fesseln</div>
 		<div><img src="bilder/teile/jar.png" alt=""><b>Glas Gras</b>Kauft der Händler an</div>
 	</div>
 </article>
@@ -1283,18 +1307,21 @@
 	<figure><img src="bilder/wohnung.jpg" alt="Möblierte Wohnung" loading="lazy"></figure>
 	<div class="tab"><table>
 		<tr><th>Objekt</th><th class="zahl">Preis</th></tr>
+		<tr><td><a href="#villa">Villa</a></td><td class="zahl">7.500 $</td></tr>
 		<tr><td>Marlow Penthouse</td><td class="zahl">5.000 $</td></tr>
 		<tr><td>Lager Ost</td><td class="zahl">3.000 $</td></tr>
 		<tr><td>Marlow-Wohnungen</td><td class="zahl">je 2.500 $</td></tr>
 		<tr><td>Umschlaghalle</td><td class="zahl">2.000 $</td></tr>
 		<tr><td>Kühllager</td><td class="zahl">1.800 $</td></tr>
-		<tr><td>Meridian Loft 1 bis 4</td><td class="zahl">je 1.000 $</td></tr>
+		<tr><td>Meridian Loft 1 bis 3</td><td class="zahl">je 1.000 $</td></tr>
 		<tr><td>Stadthaus 121 bis 126</td><td class="zahl">je 900 $</td></tr>
 		<tr><td>Red Room</td><td class="zahl">900 $</td></tr>
 		<tr><td>Café am Kai, Pfandhaus, Apotheke</td><td class="zahl">je 500 $</td></tr>
 		<tr><td>Papierladen, Plattenladen, Blumenladen, Vinyl Ost</td><td class="zahl">je 400 $</td></tr>
 		<tr><td>Astor-Wohnungen 1 bis 6, West und Ost</td><td class="zahl">je 300 $</td></tr>
 		<tr><td>Hillside-Wohnungen</td><td class="zahl">je 250 $</td></tr>
+		<tr><td>Wohnungen in der 17 Rail Street</td><td class="zahl">je 200 $</td></tr>
+		<tr><td>Zimmer im Park Hotel</td><td class="zahl">je 100 $</td></tr>
 	</table></div>
 	<p class="merke">Gekauft gehört dir die Wohnung, solange du auf dem Server bist. Verlässt du ihn, wird sie wieder frei.</p>
 	<h2>Mieten</h2>
@@ -1303,6 +1330,26 @@
 	<div class="teile"><div><img src="bilder/teile/keys.png" alt=""><b>Schlüsselbund</b>Hat jeder von Anfang an</div></div>
 	<p>Schlüssel in die Hand nehmen und Linksklick: Das Schloss geht auf oder zu. Das ganze Haus auf einmal schließt du in der App Schlüssel ab, und dort teilst du deine Türen auch mit der Gang.</p>
 	<p>Vor fremden Türen hilft <kbd>X</kbd> → Anklopfen.</p>
+</article>
+
+<article id="villa">
+	<h1>Villa</h1>
+	<aside class="brief"><img src="bilder/villa.jpg" alt="Moderne Villa mit offener Garage"><dl>
+		<dt>Ort</dt><dd>Sleeping Hollow</dd><dt>Preis</dt><dd>7.500 $</dd><dt>Lager</dt><dd>40 Plätze, 400 kg</dd></dl></aside>
+	<p class="lead">Das teuerste Haus der Stadt: zwei Etagen, Keller, Pool, Garage und ein Landeplatz im Garten.</p>
+	<p>Kaufen oder mieten kannst du sie wie jede andere <a href="#wohnungen">Wohnung</a>, danach gehören dir alle Türen und Tore.</p>
+	<ul>
+		<li><b>Tore:</b> Hof und Garage öffnest du am Taster. Fährst du mit dem Schlüssel vor, gehen sie von selbst auf und schließen hinter dir.</li>
+		<li><b>Landeplatz:</b> Am Ring daneben holst du deinen <a href="#hubschrauber">Hubschrauber</a> und stellst ihn wieder ein.</li>
+		<li><b>Lagerraum:</b> Er liegt im Keller und öffnet sich nur mit Schlüssel. Der Inhalt gehört dir: Gibst du das Haus auf, wartet er, bis du es wieder hast.</li>
+	</ul>
+	<p class="merke">Im Keller lohnt sich ein zweiter Blick.</p>
+	<div class="zwei paar" style="clear:both">
+		<figure><img src="bilder/villa_pool.jpg" alt="Beleuchteter Pool hinter der Villa bei Nacht" loading="lazy"><figcaption>Terrasse und Pool bei Nacht</figcaption></figure>
+		<figure><img src="bilder/villa_landeplatz.jpg" alt="Hubschrauber auf dem Landeplatz im Garten" loading="lazy"><figcaption>Landeplatz im Garten</figcaption></figure>
+		<figure><img src="bilder/villa_wohnen.jpg" alt="Wohnzimmer mit Kamin" loading="lazy"><figcaption>Wohnzimmer mit Kamin</figcaption></figure>
+		<figure><img src="bilder/villa_kueche.jpg" alt="Küche mit langem Esstisch" loading="lazy"><figcaption>Küche und Esstisch</figcaption></figure>
+	</div>
 </article>
 
 <article id="props">
@@ -1424,7 +1471,7 @@
 		<figure><img src="bilder/viertel_midtown.jpg" alt="Rathaus, Klinik und Park von oben" loading="lazy"><figcaption><b>Midtown</b><br>Das Zentrum: Rathaus mit Fahrschule, Klinik, Wache 17, Feuerwache und ein Park mit Brunnen.</figcaption></figure>
 		<figure><img src="bilder/viertel_central.jpg" alt="Dächer im Central District" loading="lazy"><figcaption><b>Central District</b><br>Einkaufen und Ausgehen: Central Motors, Metropolis Bank, Mall, King Fries und das Kino ORION.</figcaption></figure>
 		<figure><img src="bilder/viertel_lower.jpg" alt="Wohnblocks in der Lower East Side" loading="lazy"><figcaption><b>Lower East Side</b><br>Kirche, kleine Läden, Wohnblocks, der Kai und eine Tankstelle.</figcaption></figure>
-		<figure><img src="bilder/viertel_hollow.jpg" alt="Reihenhäuser und Hochbahn in Sleeping Hollow" loading="lazy"><figcaption><b>Sleeping Hollow</b><br>Reihenhäuser unter der Hochbahn, Revier 12, Gebrauchtwagen und eine Villa.</figcaption></figure>
+		<figure><img src="bilder/viertel_hollow.jpg" alt="Reihenhäuser und Hochbahn in Sleeping Hollow" loading="lazy"><figcaption><b>Sleeping Hollow</b><br>Reihenhäuser unter der Hochbahn, Revier 12, Gebrauchtwagen und die <a href="#villa">Villa</a>.</figcaption></figure>
 		<figure><img src="bilder/viertel_hillside.jpg" alt="Hillside mit Bahnstrecke" loading="lazy"><figcaption><b>Hillside</b><br>Werkstatt, günstige Wohnungen, die Rail Street und der Red Room.</figcaption></figure>
 		<figure><img src="bilder/viertel_harbor.jpg" alt="Hafenbecken von Green Harbor" loading="lazy"><figcaption><b>Green Harbor</b><br>Hafen und Industrie: Lagerhallen, Paketdepot, Schrottplatz und Heliport.</figcaption></figure>
 	</div>
