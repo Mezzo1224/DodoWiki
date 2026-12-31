@@ -134,14 +134,16 @@
 		<tr><td><kbd>R</kbd></td><td>Motor an und aus</td></tr>
 		<tr><td><kbd>F</kbd></td><td>Licht</td></tr>
 		<tr><td>Leertaste</td><td>Handbremse, in der Kurve zum Driften</td></tr>
-		<tr><td><kbd>W</kbd> + <kbd>S</kbd></td><td>Burnout, mit Lenken ein Donut</td></tr>
+		<tr><td><kbd>W</kbd> + <kbd>S</kbd></td><td>Burnout, mit Lenken ein Donut. Lässt du <kbd>S</kbd> los, schießt das Auto nach vorn</td></tr>
 		<tr><td>Linksklick</td><td>Hupe</td></tr>
 		<tr><td><kbd>Shift</kbd></td><td>Tempomat</td></tr>
-		<tr><td>Maustaste 4 / 5</td><td>Blinker links und rechts</td></tr>
+		<tr><td><kbd>←</kbd> / <kbd>→</kbd></td><td>Blinker links und rechts, geht auch mit Maustaste 4 und 5</td></tr>
+		<tr><td><kbd>.</kbd></td><td>Warnblinker</td></tr>
 		<tr><td><kbd>J</kbd></td><td>Kamera wechseln</td></tr>
 		<tr><td><kbd>L</kbd></td><td>Dein nächstes Tor öffnen oder schließen</td></tr>
 		<tr><td>Rechtsklick</td><td>Blick nach hinten (halten)</td></tr>
-		<tr><td><kbd>G</kbd></td><td>Einsatzfahrzeug: Blaulicht, Sirene, aus</td></tr>
+		<tr><td><kbd>G</kbd></td><td>Einsatzfahrzeug: Blaulicht an und aus</td></tr>
+		<tr><td><kbd>T</kbd></td><td>Einsatzfahrzeug: Sirene an und aus</td></tr>
 	</table></div>
 	<h2>Im Hubschrauber</h2>
 	<div class="tab"><table class="tasten">
@@ -551,10 +553,13 @@
 		<li>Bußgeld verhängen, einsperren, illegale Items beschlagnahmen</li>
 		<li>Halter abfragen, Strafzettel schreiben, Fahrzeuge abschleppen</li>
 		<li>Fahndung ausschreiben und aufheben</li>
+		<li>Offene Bußgelder einziehen, ab Kommissar auch Haftbefehle ausstellen</li>
 	</ul>
+	<h2>Offene Bußgelder</h2>
+	<p>Das Tablet zeigt unter Bußgelder, wer noch zahlen muss. Ist etwas überfällig, kann ein Kommissar dort einen Haftbefehl ausstellen. Vor Ort kassierst du über <kbd>X</kbd> → Polizei → Bußgelder einziehen. Trägt die Person Handschellen, wird Überfälliges ohne Rückfrage eingezogen.</p>
 	<h2>Nagelband und Blitzer</h2>
 	<figure><img src="bilder/blitzer.jpg" alt="Mobiler Blitzer und Nagelband am Straßenrand" loading="lazy"><figcaption>Mobiler Blitzer und Nagelband</figcaption></figure>
-	<p>Beides gibt es ab dem Rang Polizist in der Waffenkammer. In die Hand nehmen, mit Linksklick aufstellen, mit <kbd>E</kbd> wieder abbauen. Von jedem steht höchstens eins pro Polizist, und mit dem Dienstende verschwindet es.</p>
+	<p>Beides gibt es ab dem Rang Polizist in der Waffenkammer. In die Hand nehmen, zum Aufstellen Linksklick gedrückt halten, mit <kbd>E</kbd> wieder abbauen. Von jedem steht höchstens eins pro Polizist, und mit dem Dienstende verschwindet es.</p>
 	<ul>
 		<li>Das Nagelband trifft auch Streifenwagen.</li>
 		<li>Das erlaubte Tempo am Blitzer stellst du mit <kbd>X</kbd> ein.</li>
@@ -709,7 +714,7 @@
 	</table></div>
 	<p>Mit jeder Stufe steigen auch die Zinsen. Gutgeschrieben werden sie am Zahltag, alle 15 Minuten.</p>
 	<h2>Rechnungen</h2>
-	<p>Bußgelder, Taxifahrten und Werkstattkosten kommen als Rechnung aufs Handy. Du bezahlst sie in der App Bank unter Rechnungen.</p>
+	<p>Bußgelder, Taxifahrten und Werkstattkosten kommen als Rechnung aufs Handy. Du bezahlst sie in der App Bank unter Rechnungen. Nur Bußgelder haben eine Frist, sie steht auf der Rechnung.</p>
 	<figure><img src="bilder/tresor.jpg" alt="Tresor der Metropolis Bank" loading="lazy"><figcaption>Der Tresor der Bank</figcaption></figure>
 </article>
 
@@ -988,7 +993,7 @@
 		<figure><img src="bilder/auto_feuerwehr.jpg" alt="Löschfahrzeug" loading="lazy"><figcaption><b>Löschfahrzeug</b>Feuerwehr</figcaption></figure>
 		<figure><img src="bilder/auto_taxi.jpg" alt="DodoTaxi" loading="lazy"><figcaption><b>DodoTaxi</b>Taxifahrer</figcaption></figure>
 	</div>
-	<p>Mit <kbd>G</kbd> schaltest du bei Einsatzfahrzeugen erst das Blaulicht ein, dann die Sirene dazu und dann beides aus.</p>
+	<p>Bei Einsatzfahrzeugen schaltet <kbd>G</kbd> das Blaulicht und <kbd>T</kbd> die Sirene. Geht das Blaulicht aus, ist auch die Sirene still.</p>
 </article>
 </section>
 
@@ -1104,6 +1109,13 @@
 		<tr><td>Beamtenbeleidigung</td><td class="zahl">500 $</td></tr>
 	</table></div>
 	<p>Die Polizei kann davon abweichen. Bezahlt wird in der App Bank unter Rechnungen.</p>
+	<h2>Wenn du nicht zahlst</h2>
+	<ul>
+		<li>Für ein Bußgeld hast du 30 Minuten Zeit. Es zählt nur die Zeit auf dem Server, in der Zelle ruht die Frist.</li>
+		<li>Danach kommt ein Zuschlag dazu, und die Polizei kann einen Haftbefehl ausstellen.</li>
+		<li>Zahlst du doch noch in der App, ist der Haftbefehl erledigt.</li>
+		<li>Bei einer Festnahme werden überfällige Bußgelder von Konto und Bargeld abgezogen. Reicht das nicht, sitzt du den Rest zusätzlich ab.</li>
+	</ul>
 </article>
 
 <article id="fesseln">
