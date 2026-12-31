@@ -133,9 +133,9 @@
 		<tr><td><kbd>E</kbd></td><td>Aussteigen</td></tr>
 		<tr><td><kbd>R</kbd></td><td>Motor an und aus</td></tr>
 		<tr><td><kbd>F</kbd></td><td>Licht</td></tr>
-		<tr><td>Leertaste</td><td>Handbremse</td></tr>
+		<tr><td>Leertaste</td><td>Handbremse, in der Kurve zum Driften</td></tr>
+		<tr><td><kbd>W</kbd> + <kbd>S</kbd></td><td>Burnout, mit Lenken ein Donut</td></tr>
 		<tr><td>Linksklick</td><td>Hupe</td></tr>
-		<tr><td><kbd>C</kbd></td><td>Gurt</td></tr>
 		<tr><td><kbd>Shift</kbd></td><td>Tempomat</td></tr>
 		<tr><td>Maustaste 4 / 5</td><td>Blinker links und rechts</td></tr>
 		<tr><td><kbd>J</kbd></td><td>Kamera wechseln</td></tr>
@@ -472,7 +472,7 @@
 	<h2>Abbauen</h2>
 	<figure><img src="bilder/mine.jpg" alt="Die Mine mit ihren Adern, Gleisen und dem Stollen" loading="lazy"><figcaption>Jede Ader leuchtet in der Farbe ihres Erzes</figcaption></figure>
 	<p>Nimm die Spitzhacke in die Hand, stell dich an eine Ader und halte die linke Maustaste. Jeder dritte Schlag löst einen Brocken. Adern werden nie leer.</p>
-	<figure><img src="bilder/erzader.jpg" alt="Spitzhacke an einer Erzader" loading="lazy"></figure>
+	<figure><img src="bilder/erzader.jpg" alt="Bergmann vor einer Goldader" loading="lazy"></figure>
 	<h2>Welche Erze du abbauen darfst</h2>
 	<p>Mit jedem Schlag sammelst du Erfahrung. Sie bleibt dir auch nach einem Jobwechsel.</p>
 	<div class="tab"><table>
@@ -524,12 +524,13 @@
 		<dt>Zugang</dt><dd>Bewerbung im Discord</dd><dt>Notruf</dt><dd>911</dd><dt>Wachen</dt><dd>Wache 17, Revier 12</dd><dt>Ränge</dt><dd>Anwärter, Polizist, Kommissar, Hauptkommissar, Polizeidirektor</dd></dl></aside>
 	<p class="lead">Du fährst Streife, nimmst Notrufe an und verhaftest Gesuchte.</p>
 	<h2>Dienstbeginn</h2>
-	<figure><img src="bilder/wache.jpg" alt="Haupteingang des Polizeireviers in Midtown" loading="lazy"><figcaption>Wache 17 in Midtown</figcaption></figure>
+	<figure><img src="bilder/wache.jpg" alt="Haupteingang der Wache 17 in Midtown" loading="lazy"><figcaption>Wache 17 in Midtown</figcaption></figure>
 	<ol>
 		<li>Im Ring auf der Wache den Dienst beginnen.</li>
 		<li>In der Waffenkammer die Ausrüstung holen.</li>
-		<li>Den Streifenwagen oder Transporter im Hof neben der Wache holen. Im Staatsdienst öffnest du das Hoftor mit <kbd>E</kbd>. Der Hubschrauber steht auf dem Dach des Reviers.</li>
+		<li>Streifenwagen, SUV oder Transporter im Hof neben der Wache holen. Im Staatsdienst öffnest du das Hoftor mit <kbd>E</kbd>. Der Hubschrauber steht auf dem Dach des Reviers.</li>
 	</ol>
+	<figure><img src="bilder/revier12.jpg" alt="Eingang von Revier 12 in Sleeping Hollow" loading="lazy"><figcaption>Revier 12 auf der anderen Seite der Union Bridge</figcaption></figure>
 	<figure><img src="bilder/waffenkammer.jpg" alt="Waffenkammer der Wache 17" loading="lazy"><figcaption>Handschellen, Dienstmarke, Dienstwaffe, Taser, Schlagstock und Rammbock</figcaption></figure>
 	<h2>Ausrüstung</h2>
 	<div class="tab"><table>
@@ -538,6 +539,8 @@
 		<tr><td>Dienstwaffe</td><td>Zwölf Schuss, 9 mm</td></tr>
 		<tr><td>Schlagstock</td><td>Für den Nahbereich</td></tr>
 		<tr><td>Rammbock</td><td>Öffnet verschlossene Türen</td></tr>
+		<tr><td>Nagelband</td><td>Liegt quer über der Straße und sticht jeden Reifen auf, der darüber rollt</td></tr>
+		<tr><td>Blitzer</td><td>Misst das Tempo und schickt dem Fahrer das Bußgeld als Rechnung</td></tr>
 		<tr><td>Dienstmarke</td><td>Zeigt Name, Nummer und Dienstgrad</td></tr>
 	</table></div>
 	<h2>Befugnisse</h2>
@@ -548,6 +551,16 @@
 		<li>Bußgeld verhängen, einsperren, illegale Items beschlagnahmen</li>
 		<li>Halter abfragen, Strafzettel schreiben, Fahrzeuge abschleppen</li>
 		<li>Fahndung ausschreiben und aufheben</li>
+	</ul>
+	<h2>Nagelband und Blitzer</h2>
+	<figure><img src="bilder/blitzer.jpg" alt="Mobiler Blitzer und Nagelband am Straßenrand" loading="lazy"><figcaption>Mobiler Blitzer und Nagelband</figcaption></figure>
+	<p>Beides gibt es ab dem Rang Polizist in der Waffenkammer. In die Hand nehmen, mit Linksklick aufstellen, mit <kbd>E</kbd> wieder abbauen. Von jedem steht höchstens eins pro Polizist, und mit dem Dienstende verschwindet es.</p>
+	<ul>
+		<li>Das Nagelband trifft auch Streifenwagen.</li>
+		<li>Das erlaubte Tempo am Blitzer stellst du mit <kbd>X</kbd> ein.</li>
+		<li>Wer mit Blaulicht fährt, wird nicht geblitzt.</li>
+		<li>Wer den Blitzer umfährt, macht ihn kaputt.</li>
+		<li>Manche Blitzer stehen fest an einem Mast. Sie blitzen immer, auch wenn keine Polizei im Dienst ist.</li>
 	</ul>
 	<h2>Wohnungen durchsuchen</h2>
 	<p>Gehört eine Tür jemandem, braucht der Rammbock einen Durchsuchungsbeschluss. Den beantragst du an der Tür, ein Hauptkommissar oder der Direktor genehmigt ihn. Er gilt zehn Minuten.</p>
@@ -583,7 +596,7 @@
 	</ol>
 	<figure><img src="bilder/feuer.jpg" alt="Zwei Feuerwehrleute löschen einen Brand" loading="lazy"><figcaption>Mit dem Feuerlöscher reichen gut fünf Meter Abstand</figcaption></figure>
 	<p>Zu mehreren löscht ihr schneller. Kümmert sich niemand um einen Brand, geht er nach einer Viertelstunde von selbst aus.</p>
-	<figure><img src="bilder/feuerwache.jpg" alt="Drei rote Hallentore der Feuerwehr in Midtown" loading="lazy"><figcaption>Feuerwache 17 in Midtown. Vor den Toren gilt Parkverbot</figcaption></figure>
+	<figure><img src="bilder/feuerwache.jpg" alt="Rote Hallentore der Feuerwache in Midtown" loading="lazy"><figcaption>Die Feuerwache in Midtown. Vor den Toren gilt Parkverbot</figcaption></figure>
 </article>
 
 <article id="anwalt">
@@ -864,7 +877,8 @@
 	<p class="lead">Alle Tasten stehen unter <a href="#steuerung">Steuerung</a>, vieles geht auch über <kbd>X</kbd> → Fahrzeug.</p>
 	<h2>Unterwegs</h2>
 	<ul>
-		<li>Schnall dich mit <kbd>C</kbd> an. Ohne Gurt verletzt dich ein Unfall.</li>
+		<li>Zum Driften in der Kurve kurz die Leertaste ziehen, Gas geben und gegenlenken.</li>
+		<li>Im Stand <kbd>W</kbd> und <kbd>S</kbd> zusammen halten macht einen Burnout. Mit Lenken dreht sich das Auto im Kreis.</li>
 		<li>Der Blinker geht nach dem Abbiegen von selbst aus.</li>
 		<li>Der Tempomat (<kbd>Shift</kbd>) hält dein aktuelles Tempo.</li>
 		<li>Bei Regen und Gewitter ist die Straße rutschig. Brems früher.</li>
@@ -885,7 +899,7 @@
 
 <article id="garage">
 	<h1>Garage und Schlüssel</h1>
-	<aside class="brief"><img src="bilder/tiefgarage.jpg" alt="Tiefgarage mit freien Plätzen"><dl>
+	<aside class="brief"><img src="bilder/tiefgarage.jpg" alt="Einfahrt zum Parkhaus Union Garage"><dl>
 		<dt>Garagen</dt><dd>Union Garage, Garagen Central, Hillside, Sleeping Hollow, Green Harbor, Garage am Kai</dd></dl></aside>
 	<p class="lead">Zum Einparken steigst du aus, gehst zum Ring und drückst <kbd>E</kbd>. Am selben Ring holst du deine Autos auch wieder heraus.</p>
 	<ul>
@@ -912,7 +926,7 @@
 		<li>Fährt das Auto noch, hilft der <a href="#mechaniker">Mechaniker</a>.</li>
 	</ul>
 	<h2>Tuning</h2>
-	<p>Motor, Lack, Hupe, Peilsender und mehr baut die Garage ein, sobald das Auto eingeparkt ist. Preise und Auswahl stehen unter <a href="#tuning">Tuning in der Garage</a>.</p>
+	<p>Motor, Lack, Peilsender und mehr baut die Garage ein, sobald das Auto eingeparkt ist. Preise und Auswahl stehen unter <a href="#tuning">Tuning in der Garage</a>.</p>
 </article>
 
 <article id="tuning">
@@ -935,13 +949,12 @@
 		<tr><th>Extra</th><th>Auswahl</th><th class="zahl">Preis</th></tr>
 		<tr><td>Lack</td><td>14 Farben und die Farben des Modells, mit <a href="#premium">Premium</a> noch zehn besondere</td><td class="zahl">15.000 $</td></tr>
 		<tr><td>Felgen</td><td>9 Farben</td><td class="zahl">25.000 $</td></tr>
-		<tr><td>Hupe</td><td>Sportwagen, Limousine, Quad, Löschzug, Lokomotive</td><td class="zahl">30.000 $</td></tr>
 		<tr><td>Unterbodenlicht</td><td>9 Farben</td><td class="zahl">60.000 $</td></tr>
 		<tr><td>GPS-Peilsender</td><td>Zeigt dir dein Auto jederzeit auf der Karte</td><td class="zahl">80.000 $</td></tr>
 		<tr><td>Wunschkennzeichen</td><td>2 bis 9 Zeichen, jedes nur einmal in der Stadt</td><td class="zahl">100.000 $</td></tr>
 	</table></div>
 	<ul>
-		<li>Normale Felgen und Hupe bekommst du kostenlos zurück, auch das Unterbodenlicht baut die Garage gratis wieder aus.</li>
+		<li>Normale Felgen bekommst du kostenlos zurück, auch das Unterbodenlicht baut die Garage gratis wieder aus.</li>
 		<li>Für Hubschrauber gibt es Panzerung und Peilsender.</li>
 	</ul>
 </article>
@@ -968,10 +981,11 @@
 	<p class="lead">Im Dienst holst du dir am Fuhrpark einen Wagen. Am Dienstende ist er wieder weg.</p>
 	<div class="wagen">
 		<figure><img src="bilder/auto_polizei.jpg" alt="Streifenwagen" loading="lazy"><figcaption><b>Streifenwagen</b>Polizei</figcaption></figure>
+		<figure><img src="bilder/auto_polizei_suv.jpg" alt="Polizei-SUV" loading="lazy"><figcaption><b>SUV</b>Polizei</figcaption></figure>
 		<figure><img src="bilder/auto_polizei_van.jpg" alt="Polizei-Transporter" loading="lazy"><figcaption><b>Transporter</b>Polizei</figcaption></figure>
 		<figure><img src="bilder/auto_polizei_heli.jpg" alt="Polizeihubschrauber" loading="lazy"><figcaption><b>Polizeihubschrauber</b>Polizei, mit Suchscheinwerfer</figcaption></figure>
 		<figure><img src="bilder/auto_rtw.jpg" alt="Rettungswagen" loading="lazy"><figcaption><b>Rettungswagen</b>Rettungsdienst</figcaption></figure>
-		<figure><img src="bilder/auto_feuerwehr.jpg" alt="Löschfahrzeug DAN TGM" loading="lazy"><figcaption><b>DAN TGM Löschfahrzeug</b>Feuerwehr</figcaption></figure>
+		<figure><img src="bilder/auto_feuerwehr.jpg" alt="Löschfahrzeug" loading="lazy"><figcaption><b>Löschfahrzeug</b>Feuerwehr</figcaption></figure>
 		<figure><img src="bilder/auto_taxi.jpg" alt="DodoTaxi" loading="lazy"><figcaption><b>DodoTaxi</b>Taxifahrer</figcaption></figure>
 	</div>
 	<p>Mit <kbd>G</kbd> schaltest du bei Einsatzfahrzeugen erst das Blaulicht ein, dann die Sirene dazu und dann beides aus.</p>
@@ -1301,10 +1315,11 @@
 <article id="wohnungen">
 	<h1>Türen und Wohnungen</h1>
 	<p class="lead">Sieh eine freie Tür an und drücke <kbd>X</kbd> → Kaufen. Du bekommst gleich die ganze Wohnung. Du kannst immer nur ein Objekt haben, gekauft oder gemietet.</p>
-	<figure><img src="bilder/wohnung.jpg" alt="Möblierte Wohnung" loading="lazy"></figure>
+	<figure><img src="bilder/wohnung.jpg" alt="Wohnzimmer mit Kamin im Marlow Penthouse" loading="lazy"></figure>
 	<div class="tab"><table>
 		<tr><th>Objekt</th><th class="zahl">Preis</th></tr>
 		<tr><td><a href="#villa">Villa</a></td><td class="zahl">7.500 $</td></tr>
+		<tr><td><a href="#heron">Heron Island 1 bis 4 und 6 bis 10</a></td><td class="zahl">je 6.500 $</td></tr>
 		<tr><td>Marlow Penthouse</td><td class="zahl">5.000 $</td></tr>
 		<tr><td>Lager Ost</td><td class="zahl">3.000 $</td></tr>
 		<tr><td>Marlow-Wohnungen</td><td class="zahl">je 2.500 $</td></tr>
@@ -1344,9 +1359,9 @@
 <article id="villa">
 	<h1>Villa</h1>
 	<aside class="brief"><img src="bilder/villa.jpg" alt="Moderne Villa mit offener Garage"><dl>
-		<dt>Ort</dt><dd>Sleeping Hollow</dd><dt>Preis</dt><dd>7.500 $</dd><dt>Lager</dt><dd>40 Plätze, 400 kg</dd></dl></aside>
+		<dt>Ort</dt><dd><a href="#heron">Heron Island</a></dd><dt>Preis</dt><dd>7.500 $</dd><dt>Lager</dt><dd>40 Plätze, 400 kg</dd></dl></aside>
 	<p class="lead">Die Villa ist das teuerste Haus der Stadt. Sie hat zwei Etagen, einen Keller, einen Pool, eine Garage und einen Landeplatz im Garten.</p>
-	<p>Kaufen oder mieten kannst du sie wie jede andere <a href="#wohnungen">Wohnung</a>, danach gehören dir alle Türen und Tore.</p>
+	<p>Kaufen oder mieten kannst du sie wie jede andere <a href="#wohnungen">Wohnung</a>, danach gehören dir alle Türen und Tore. Sie steht auf <a href="#heron">Heron Island</a>, dein Schlüssel öffnet auch das Tor der Insel.</p>
 	<ul>
 		<li><b>Tore:</b> Hof und Garage öffnest du am Taster, im Handy unter <a href="#immobilien">Immobilien</a> oder mit <kbd>L</kbd>. Fährst du mit dem Schlüssel vor, gehen sie von selbst auf und schließen hinter dir.</li>
 		<li><b>Landeplatz:</b> Am Ring daneben holst du deinen <a href="#hubschrauber">Hubschrauber</a> und stellst ihn wieder ein.</li>
@@ -1359,6 +1374,14 @@
 		<figure><img src="bilder/villa_wohnen.jpg" alt="Wohnzimmer mit Kamin" loading="lazy"><figcaption>Wohnzimmer mit Kamin</figcaption></figure>
 		<figure><img src="bilder/villa_kueche.jpg" alt="Küche mit langem Esstisch" loading="lazy"><figcaption>Küche und Esstisch</figcaption></figure>
 	</div>
+</article>
+
+<article id="heron">
+	<h1>Heron Island</h1>
+	<p class="lead">Auf der Insel vor Green Harbor stehen die Villa und neun weitere Häuser am Wasser.</p>
+	<figure><img src="bilder/heron.jpg" alt="Häuser am Wasser auf Heron Island" loading="lazy"><figcaption>Heron Island</figcaption></figure>
+	<p>Eine kurze Straße führt vom Hafen hinüber. Das Tor geht für alle auf, denen auf der Insel ein Haus gehört, im Auto von selbst. Besucher klingeln am Tor. Hinaus kommst du immer.</p>
+	<p>Jedes Haus hat zwei Etagen, einen Keller mit Lager, eine Garage und einen Garten. Du kaufst oder mietest es wie jede andere <a href="#wohnungen">Wohnung</a>.</p>
 </article>
 
 <article id="props">
@@ -1479,9 +1502,9 @@
 		<figure><img src="bilder/viertel_midtown.jpg" alt="Rathaus, Klinik und Park von oben" loading="lazy"><figcaption><b>Midtown</b><br>Das Zentrum: Rathaus mit Fahrschule, Klinik, Wache 17, Feuerwache und ein Park mit Brunnen.</figcaption></figure>
 		<figure><img src="bilder/viertel_central.jpg" alt="Dächer im Central District" loading="lazy"><figcaption><b>Central District</b><br>Einkaufen und Ausgehen: Central Motors, Metropolis Bank, Mall, King Fries und das Kino ORION.</figcaption></figure>
 		<figure><img src="bilder/viertel_lower.jpg" alt="Wohnblocks in der Lower East Side" loading="lazy"><figcaption><b>Lower East Side</b><br>Kirche, kleine Läden, Wohnblocks, der Kai und eine Tankstelle.</figcaption></figure>
-		<figure><img src="bilder/viertel_hollow.jpg" alt="Reihenhäuser und Hochbahn in Sleeping Hollow" loading="lazy"><figcaption><b>Sleeping Hollow</b><br>Reihenhäuser unter der Hochbahn, Revier 12, Gebrauchtwagen und die <a href="#villa">Villa</a>.</figcaption></figure>
+		<figure><img src="bilder/viertel_hollow.jpg" alt="Reihenhäuser und Hochbahn in Sleeping Hollow" loading="lazy"><figcaption><b>Sleeping Hollow</b><br>Reihenhäuser unter der Hochbahn, Revier 12, Gebrauchtwagen und die Mine.</figcaption></figure>
 		<figure><img src="bilder/viertel_hillside.jpg" alt="Hillside mit Bahnstrecke" loading="lazy"><figcaption><b>Hillside</b><br>Werkstatt, günstige Wohnungen, die Rail Street und der Red Room.</figcaption></figure>
-		<figure><img src="bilder/viertel_harbor.jpg" alt="Hafenbecken von Green Harbor" loading="lazy"><figcaption><b>Green Harbor</b><br>Hafen und Industrie: Lagerhallen, Paketdepot, Schrottplatz und Heliport.</figcaption></figure>
+		<figure><img src="bilder/viertel_harbor.jpg" alt="Hafenbecken von Green Harbor" loading="lazy"><figcaption><b>Green Harbor</b><br>Hafen und Industrie: Lagerhallen, Paketdepot, Schrottplatz und Heliport. Davor liegt <a href="#heron">Heron Island</a>.</figcaption></figure>
 	</div>
 	<h2>Sehenswert</h2>
 	<div class="zwei">
@@ -1553,7 +1576,7 @@
 		<figure><img src="bilder/skyline.jpg" alt="Skyline am Fluss bei klarem Himmel" loading="lazy"><figcaption>Klar</figcaption></figure>
 		<figure><img src="bilder/wetter_nebel.jpg" alt="Bäume im Nebel" loading="lazy"><figcaption>Nebel</figcaption></figure>
 		<figure><img src="bilder/wetter_regen.jpg" alt="Park Hotel bei Regen in der Nacht" loading="lazy"><figcaption>Regen</figcaption></figure>
-		<figure><img src="bilder/wetter_nacht.jpg" alt="Eingang der Central Mall bei Nacht" loading="lazy"><figcaption>Nacht</figcaption></figure>
+		<figure><img src="bilder/wetter_nacht.jpg" alt="Kino Orion bei Nacht" loading="lazy"><figcaption>Nacht</figcaption></figure>
 	</div>
 </article>
 </section>
